@@ -3,7 +3,7 @@ import { ProjectCard } from "../components/ProjectCard";
 import { ProjectDialog } from "../components/ProjectDialog";
 import { Reveal } from "../components/Reveal";
 import { SectionHeader } from "../components/SectionHeader";
-import { projects, type Project, type ProjectCategory } from "../data/projects";
+import { archivedProjects, projects, type Project, type ProjectCategory } from "../data/projects";
 import { useFlip } from "../hooks/useFlip";
 import { useI18n } from "../i18n/context";
 import { cn } from "../lib/cn";
@@ -57,6 +57,24 @@ export function Projects() {
         <ul className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
           {visible.map((project, index) => (
             <li key={project.id} ref={flip(project.id)}>
+              <Reveal delay={(index % 3) * 110} className="h-full">
+                <ProjectCard
+                  project={project}
+                  active={opened?.project.id === project.id}
+                  onOpen={(origin) => setOpened({ project, origin })}
+                />
+              </Reveal>
+            </li>
+          ))}
+        </ul>
+
+        {/* Earlier work: outside the filters and their counters */}
+        <h3 id="archive-title" className="eyebrow mt-20 mb-8 border-t border-line pt-8">
+          {t.projects.archive}
+        </h3>
+        <ul aria-labelledby="archive-title" className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+          {archivedProjects.map((project, index) => (
+            <li key={project.id}>
               <Reveal delay={(index % 3) * 110} className="h-full">
                 <ProjectCard
                   project={project}

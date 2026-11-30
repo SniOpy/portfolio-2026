@@ -35,6 +35,7 @@ export const fr = {
     demo: "Démo",
     code: "Code",
     privateRepo: "Code privé",
+    archive: "Anciens projets",
     screenshot: "Capture d'écran du projet",
     open: "Voir le projet",
     close: "Fermer",
