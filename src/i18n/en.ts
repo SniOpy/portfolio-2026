@@ -36,6 +36,7 @@ export const en: Dict = {
     demo: "Live demo",
     code: "Code",
     privateRepo: "Private code",
+    archive: "Earlier projects",
     screenshot: "Screenshot of the project",
     open: "View project",
     close: "Close",

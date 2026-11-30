@@ -169,6 +169,98 @@ export const projects: Project[] = [
   },
 ];
 
+/** Earlier work, listed apart below the main grid (newest first). */
+export const archivedProjects: Project[] = [
+  {
+    id: "ecotrend",
+    name: "EcoTrend",
+    year: "2025",
+    category: "fullstack",
+    accent: "#4ade80",
+    image: "/projects/ecotrend.webp",
+    context: { fr: "E-commerce full stack", en: "Full-stack e-commerce" },
+    summary: {
+      fr: "Boutique en ligne éco-responsable : catalogue filtrable, panier dynamique, fiches produits et authentification.",
+      en: "Eco-friendly online store: filterable catalogue, dynamic cart, product pages and authentication.",
+    },
+    engine: {
+      fr: [
+        "Front React + Vite avec React Router et styled-components",
+        "API REST Node.js / Express sécurisée par JWT",
+        "Base PostgreSQL, mots de passe hashés avec bcrypt",
+        "Front déployé sur Vercel, API et base sur Render",
+      ],
+      en: [
+        "React + Vite front-end with React Router and styled-components",
+        "Node.js / Express REST API secured with JWT",
+        "PostgreSQL database, passwords hashed with bcrypt",
+        "Front-end on Vercel, API and database on Render",
+      ],
+    },
+    stack: ["React", "Express", "PostgreSQL", "JWT"],
+    repo: "https://github.com/SniOpy/ecoTrend",
+  },
+  {
+    id: "crazee-burger",
+    name: "Crazee Burger",
+    year: "2024",
+    category: "front",
+    accent: "#fb923c",
+    image: "/projects/crazee-burger.webp",
+    context: { fr: "Application de commande en ligne", en: "Online ordering app" },
+    summary: {
+      fr: "Application de commande en ligne avec un mode admin : chaque utilisateur gère son propre menu, synchronisé en temps réel.",
+      en: "Online ordering app with an admin mode: each user manages their own menu, synced in real time.",
+    },
+    engine: {
+      fr: [
+        "Hooks personnalisés pour isoler la logique métier",
+        "Design system avec styled-components",
+        "Synchronisation temps réel avec Firebase Firestore",
+        "Chaque merge validé en revue de code par un lead dev",
+      ],
+      en: [
+        "Custom hooks to isolate business logic",
+        "Design system with styled-components",
+        "Real-time sync with Firebase Firestore",
+        "Every merge approved in code review by a lead developer",
+      ],
+    },
+    stack: ["React", "Vite", "styled-components", "Firebase"],
+    demo: "https://crazee-burger-eta-nine.vercel.app",
+    repo: "https://github.com/SniOpy/crazee-burger",
+  },
+  {
+    id: "odog",
+    name: "O'Dog Next Door",
+    year: "2023",
+    category: "fullstack",
+    accent: "#38bdf8",
+    image: "/projects/odog.webp",
+    context: { fr: "Application web · équipe de 5", en: "Web app · team of 5" },
+    summary: {
+      fr: "Application de garde partagée d'animaux entre voisins : profils, recherche géolocalisée, réservations et messagerie.",
+      en: "Shared pet-sitting app between neighbours: profiles, geolocated search, bookings and messaging.",
+    },
+    engine: {
+      fr: [
+        "État global avec Redux Toolkit, formulaires validés avec Yup",
+        "Carte interactive avec React Leaflet",
+        "API Express + PostgreSQL, sessions stockées dans Redis",
+        "Scrum en équipe : sprints, daily, revues de code",
+      ],
+      en: [
+        "Global state with Redux Toolkit, forms validated with Yup",
+        "Interactive map with React Leaflet",
+        "Express + PostgreSQL API, sessions stored in Redis",
+        "Team Scrum: sprints, dailies, code reviews",
+      ],
+    },
+    stack: ["React", "Redux Toolkit", "Leaflet", "Express", "PostgreSQL", "Redis"],
+    repo: "https://github.com/SniOpy/Dog-Next-door-",
+  },
+];
+
 export const stack = [
   "React",
   "TypeScript",
@@ -194,4 +286,5 @@ export const CORE_STACK: Readonly<Record<string, number>> = {
   PostgreSQL: 1,
   Vite: 1,
   "Tailwind CSS": 1,
+  "Redux Toolkit": 1,
 };
