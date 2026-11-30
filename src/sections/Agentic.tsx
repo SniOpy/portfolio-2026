@@ -63,6 +63,7 @@ export function Agentic() {
               ))}
             </dl>
             <p className="mt-6 text-lg leading-relaxed font-medium">{t.agentic.conclusion}</p>
+            <p className="chip mt-6 inline-block">{t.agentic.training}</p>
           </Reveal>
         </div>
       </div>

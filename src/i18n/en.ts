@@ -10,7 +10,6 @@ export const en: Dict = {
     agentic: "Agentic",
     lab: "Lab",
     product: "My edge",
-    journey: "Journey",
     contact: "Contact",
     source: "Site source",
     switchTo: "Français",
@@ -73,6 +72,7 @@ export const en: Dict = {
       ],
     },
     conclusion: "No magic prompts: written rules, tests and a human review on every PR.",
+    training: "Claude Code corporate training (ViDev)",
   },
   lab: {
     eyebrow: "Lab",
@@ -96,47 +96,6 @@ export const en: Dict = {
       hint: "Scroll progress drives every card (useScrollProgress).",
       steps: ["Component", "Hook", "Context", "Interface"],
     },
-  },
-  journey: {
-    eyebrow: "Journey",
-    title: "A long practice, a steady skills progression.",
-    items: [
-      {
-        date: "2016",
-        title: "First lines of code",
-        text: "Self-taught: Codecademy then OpenClassrooms. My first GitHub repositories date back to February 2016.",
-      },
-      {
-        date: "Apr – Oct 2023",
-        title: "Web & mobile developer degree — O'clock",
-        text: "French state-certified degree: React, Node.js, PostgreSQL and Scrum teamwork.",
-      },
-      {
-        date: "2023 →",
-        title: "Freelance — Madapes Agency",
-        text: "Websites and web apps: from the brief to production, including tracking and acquisition.",
-      },
-      {
-        date: "2024",
-        title: "Intensive React training — ViDev",
-        text: "Advanced hooks, design system, clean code and code reviews by a lead developer.",
-      },
-      {
-        date: "Jan 2026",
-        title: "Google Ads training — Digibusiness",
-        text: "Coaching with Moneeb Butt: account structure and Quality Score, Search campaigns, conversion tracking, optimisation and budget management, Google Shopping and Performance Max.",
-      },
-      {
-        date: "2026",
-        title: "Colourpig — React / TypeScript / Shopify Hydrogen",
-        text: "Prototype delivered in one week, then migrated to Shopify Hydrogen.",
-      },
-      {
-        date: "2026",
-        title: "Claude Code for teams — ViDev (in progress)",
-        text: "Agentic development: AI agent workflow for front-end, back-end, testing, review and DevOps. CLAUDE.md, skills, hooks, sub-agents, MCP, automated PR reviews and deployments.",
-      },
-    ],
   },
   product: {
     eyebrow: "My edge",

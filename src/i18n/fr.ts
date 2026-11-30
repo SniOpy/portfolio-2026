@@ -8,7 +8,6 @@ export const fr = {
     agentic: "Agentique",
     lab: "Lab",
     product: "Mon plus",
-    journey: "Parcours",
     contact: "Contact",
     source: "Code du site",
     switchTo: "English",
@@ -72,6 +71,7 @@ export const fr = {
       ],
     },
     conclusion: "Ce ne sont pas des prompts magiques : ce sont des règles écrites, des tests et une relecture humaine à chaque PR.",
+    training: "Formation Claude Code en entreprise (ViDev)",
   },
   lab: {
     eyebrow: "Lab",
@@ -95,47 +95,6 @@ export const fr = {
       hint: "La progression du scroll pilote chaque carte (useScrollProgress).",
       steps: ["Composant", "Hook", "Contexte", "Interface"],
     },
-  },
-  journey: {
-    eyebrow: "Parcours",
-    title: "Une pratique longue, une montée en compétence continue.",
-    items: [
-      {
-        date: "2016",
-        title: "Premières lignes de code",
-        text: "Autodidacte : Codecademy puis OpenClassrooms. Mes premiers dépôts GitHub datent de février 2016.",
-      },
-      {
-        date: "Avr. – oct. 2023",
-        title: "Titre professionnel — O'clock",
-        text: "Développeur d'application web et mobile : React, Node.js, PostgreSQL et travail en équipe Scrum.",
-      },
-      {
-        date: "2023 →",
-        title: "Freelance — Madapes Agency",
-        text: "Sites et applications web : du besoin à la mise en production, avec le tracking et l'acquisition.",
-      },
-      {
-        date: "2024",
-        title: "Formation intensive React — ViDev",
-        text: "Hooks avancés, design system, clean code et revue de code par un lead dev.",
-      },
-      {
-        date: "Janv. 2026",
-        title: "Formation Google Ads — Digibusiness",
-        text: "Accompagnement avec Moneeb Butt : structure de compte et Quality Score, campagnes Search, tracking des conversions, optimisation et pilotage du budget, Google Shopping et Performance Max.",
-      },
-      {
-        date: "2026",
-        title: "Colourpig — React / TypeScript / Shopify Hydrogen",
-        text: "Prototype livré en une semaine, puis migration vers Shopify Hydrogen.",
-      },
-      {
-        date: "2026",
-        title: "Claude Code en entreprise — ViDev (en cours)",
-        text: "Développement agentique : workflow d'agents IA front, back, tests, review et DevOps. CLAUDE.md, skills, hooks, sub-agents, MCP, reviews de PR et déploiement automatisés.",
-      },
-    ],
   },
   product: {
     eyebrow: "Mon plus",

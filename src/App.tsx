@@ -6,7 +6,6 @@ import { useI18n } from "./i18n/context";
 import { Agentic } from "./sections/Agentic";
 import { Contact } from "./sections/Contact";
 import { Hero } from "./sections/Hero";
-import { Journey } from "./sections/Journey";
 import { Lab } from "./sections/Lab";
 import { Product } from "./sections/Product";
 import { Projects } from "./sections/Projects";
@@ -33,7 +32,6 @@ export function App() {
         <Projects />
         <Agentic />
         <Lab />
-        <Journey />
         <Product />
         <Contact />
       </main>
