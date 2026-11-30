@@ -3,9 +3,9 @@ import { Nav } from "./components/Nav";
 import { site } from "./data/site";
 import { useSpotlight } from "./hooks/useSpotlight";
 import { useI18n } from "./i18n/context";
+import { Agentic } from "./sections/Agentic";
 import { Contact } from "./sections/Contact";
 import { Hero } from "./sections/Hero";
-import { Journey } from "./sections/Journey";
 import { Lab } from "./sections/Lab";
 import { Product } from "./sections/Product";
 import { Projects } from "./sections/Projects";
@@ -30,8 +30,8 @@ export function App() {
         <Hero />
         <Stack />
         <Projects />
+        <Agentic />
         <Lab />
-        <Journey />
         <Product />
         <Contact />
       </main>

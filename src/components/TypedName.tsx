@@ -1,6 +1,7 @@
 import { useRef, type CSSProperties } from "react";
 import { useInView } from "../hooks/useInView";
 import { useTypeLoop } from "../hooks/useTypeLoop";
+import { cn } from "../lib/cn";
 
 /**
  * One colour per cycle: the name is typed in violet, erased, retyped in fuchsia, then cyan,
@@ -20,7 +21,7 @@ interface TypedNameProps {
 }
 
 /**
- * First name is static; the last name loops: typed key by key, held, erased
+ * First name is static; the last name starts complete, then loops: held, erased
  * key by key, then retyped in the next colour. The loop pauses while the
  * hero is off-screen, and screen readers get the full name once.
  */
@@ -48,7 +49,11 @@ export function TypedName({ firstName, lastName }: TypedNameProps) {
       {/* min-height reserves the line so nothing below jumps while typing */}
       <span ref={ref} aria-hidden className="block min-h-[1.05em] whitespace-nowrap">
         {letters.map((char, i) => (
-          <span key={`${cycle}-${i}`} className={`inline-block animate-keypress ${color.text}`}>
+          <span
+            key={`${cycle}-${i}`}
+            // No key press on the first cycle: the name is already there on load.
+            className={cn("inline-block", cycle > 0 && "animate-keypress", color.text)}
+          >
             {char}
           </span>
         ))}

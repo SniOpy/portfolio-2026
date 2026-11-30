@@ -1,5 +1,5 @@
 import { ButtonLink } from "../components/Button";
-import { GitHub, LinkedIn } from "../components/icons";
+import { GitHub, LinkedIn, Mail } from "../components/icons";
 import { Reveal } from "../components/Reveal";
 import { SplitReveal } from "../components/SplitReveal";
 import { site } from "../data/site";
@@ -35,11 +35,9 @@ export function Contact() {
               <ButtonLink href={site.linkedin} target="_blank" magnetic icon={<LinkedIn />}>
                 {t.contact.linkedin}
               </ButtonLink>
-              {site.email && (
-                <ButtonLink href={`mailto:${site.email}`} variant="ghost">
-                  {t.contact.email}
-                </ButtonLink>
-              )}
+              <ButtonLink href={`mailto:${site.email}`} variant="ghost" icon={<Mail />}>
+                {t.contact.email}
+              </ButtonLink>
               <ButtonLink href={site.github} target="_blank" variant="ghost" icon={<GitHub />}>
                 GitHub
               </ButtonLink>

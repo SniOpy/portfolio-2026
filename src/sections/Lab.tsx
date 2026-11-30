@@ -27,7 +27,7 @@ export function Lab() {
         <div className="blob bottom-[5%] left-[20%] size-[460px] bg-sky/20 [animation-delay:-13s]" />
       </div>
       <div className="container-page">
-        <SectionHeader id="lab-title" index="02" eyebrow={t.lab.eyebrow} title={t.lab.title} intro={t.lab.intro} />
+        <SectionHeader id="lab-title" index="03" eyebrow={t.lab.eyebrow} title={t.lab.title} intro={t.lab.intro} />
 
         <div className="grid gap-6 lg:grid-cols-2">
           <DemoCard title={t.lab.shade.title} hint={t.lab.shade.hint} delay={0}>

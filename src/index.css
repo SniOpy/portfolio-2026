@@ -240,11 +240,14 @@
   translate: calc(var(--mx, 0) * var(--depth, 20px)) calc(var(--my, 0) * var(--depth, 20px));
 }
 
-/* Hero recedes as it scrolls away (useScrollProgress, mode "pass") */
-.hero-exit {
-  opacity: calc(1 - var(--progress, 0) * 1.4);
-  transform: translateY(calc(var(--progress, 0) * -90px)) scale(calc(1 - var(--progress, 0) * 0.06));
-  transform-origin: top left;
+/* Hero entrance: movement only, so the text is readable from the very first frame */
+.hero-in {
+  animation: rise-in 0.8s var(--ease-out-expo) backwards;
+}
+@keyframes rise-in {
+  from {
+    transform: translateY(18px);
+  }
 }
 
 /* Border light that follows the pointer (useSpotlight sets --sx / --sy) */
@@ -364,13 +367,15 @@
   .reveal,
   .scroll-card,
   .split-inner,
-  .rule-draw,
-  .hero-exit {
+  .rule-draw {
     opacity: 1;
     transform: none;
     filter: none;
   }
   .depth {
     translate: none;
+  }
+  .hero-in {
+    animation: none;
   }
 }

@@ -1,32 +1,23 @@
 import { useRef } from "react";
 import { ButtonLink } from "../components/Button";
+import { CodeWindow, type CodeLine } from "../components/CodeWindow";
 import { ArrowDown, Download, GitHub } from "../components/icons";
-import { Reveal } from "../components/Reveal";
 import { ScrambleText } from "../components/ScrambleText";
 import { TypedName } from "../components/TypedName";
 import { site } from "../data/site";
 import { usePointerParallax } from "../hooks/usePointerParallax";
-import { useScrollProgress } from "../hooks/useScrollProgress";
 import { useI18n } from "../i18n/context";
 
 /** Simplified excerpt of this repository's src/hooks/useFlip.ts. */
-const SNIPPET = [
-  { tokens: [["kw", "export function "], ["fn", "useFlip"], ["tx", "(deps) {"]] },
-  { tokens: [["tx", "  "], ["kw", "const "], ["tx", "reduced = "], ["fn", "usePrefersReducedMotion"], ["tx", "();"]] },
-  { tokens: [["fn", "  useLayoutEffect"], ["tx", "(() => {"]] },
-  { tokens: [["cm", "    // First → Last → Invert → Play"]] },
-  { tokens: [["tx", "    node."], ["fn", "animate"], ["tx", "(["], ["st", "{ transform }"], ["tx", ", "], ["st", "{ none }"], ["tx", "]);"]] },
-  { tokens: [["tx", "  }, deps);"]] },
-  { tokens: [["tx", "}"]] },
-] as const;
-
-const tokenColor = {
-  kw: "text-secondary",
-  fn: "text-accent",
-  st: "text-emerald-300",
-  cm: "text-muted italic",
-  tx: "text-soft",
-} as const;
+const SNIPPET: CodeLine[] = [
+  [["kw", "export function "], ["fn", "useFlip"], ["tx", "(deps) {"]],
+  [["tx", "  "], ["kw", "const "], ["tx", "reduced = "], ["fn", "usePrefersReducedMotion"], ["tx", "();"]],
+  [["fn", "  useLayoutEffect"], ["tx", "(() => {"]],
+  [["cm", "    // First → Last → Invert → Play"]],
+  [["tx", "    node."], ["fn", "animate"], ["tx", "(["], ["st", "{ transform }"], ["tx", ", "], ["st", "{ none }"], ["tx", "]);"]],
+  [["tx", "  }, deps);"]],
+  [["tx", "}"]],
+];
 
 const FACT_COLORS = ["#7c3aed", "#ec4899", "#06b6d4", "#f59e0b"];
 
@@ -34,7 +25,6 @@ export function Hero() {
   const { t, pick } = useI18n();
   const section = useRef<HTMLElement>(null);
   usePointerParallax(section);
-  useScrollProgress(section, { mode: "pass", anchor: 0 });
 
   return (
     <section ref={section} id="top" aria-labelledby="hero-title" className="relative isolate overflow-hidden pt-32 pb-20 md:pt-40 lg:pb-28">
@@ -56,9 +46,9 @@ export function Hero() {
         </svg>
       </div>
 
-      <div className="hero-exit container-page grid grid-cols-1 items-end gap-14 lg:grid-cols-12 lg:gap-10">
+      <div className="container-page grid grid-cols-1 items-end gap-14 lg:grid-cols-12 lg:gap-10">
         <div className="min-w-0 lg:col-span-7">
-          <Reveal>
+          <div className="hero-in">
             <p className="inline-flex items-center gap-2 rounded-full border border-line bg-card px-3 py-1.5 text-xs text-soft">
               <span className="relative flex size-2">
                 <span className="absolute inline-flex size-full animate-ping rounded-full bg-emerald-500 opacity-60" />
@@ -66,30 +56,30 @@ export function Hero() {
               </span>
               {t.hero.status}
             </p>
-          </Reveal>
+          </div>
 
-          <Reveal delay={80}>
+          <div className="hero-in" style={{ animationDelay: "80ms" }}>
             <h1
               id="hero-title"
               className="mt-8 text-[clamp(3rem,9vw,6.5rem)] leading-[0.95] font-extrabold tracking-[-0.04em]"
             >
               <TypedName firstName="Soufiane" lastName="Ibnaïche" />
             </h1>
-          </Reveal>
+          </div>
 
-          <Reveal delay={160}>
+          <div className="hero-in" style={{ animationDelay: "160ms" }}>
             <ScrambleText
               text={t.hero.role}
               className="mt-6 cursor-default font-mono text-base font-semibold md:text-lg"
               textClassName="text-shimmer"
             />
-          </Reveal>
+          </div>
 
-          <Reveal delay={240}>
+          <div className="hero-in" style={{ animationDelay: "240ms" }}>
             <p className="mt-6 max-w-xl text-lg leading-relaxed text-soft">{t.hero.pitch}</p>
-          </Reveal>
+          </div>
 
-          <Reveal delay={320} className="mt-9 flex flex-wrap gap-3">
+          <div className="hero-in mt-9 flex flex-wrap gap-3" style={{ animationDelay: "320ms" }}>
             <ButtonLink href="#projects" magnetic icon={<ArrowDown />}>
               {t.hero.ctaProjects}
             </ButtonLink>
@@ -104,10 +94,10 @@ export function Hero() {
               className="px-3.5"
               icon={<GitHub />}
             />
-          </Reveal>
+          </div>
         </div>
 
-        <Reveal delay={200} className="relative min-w-0 lg:col-span-5">
+        <div className="hero-in relative min-w-0 lg:col-span-5" style={{ animationDelay: "200ms" }}>
           <figure className="depth group relative mx-auto max-w-[380px] [--depth:-18px] lg:mr-0 lg:ml-auto">
             {/* Colour block behind the portrait: swings out on hover */}
             <div
@@ -131,12 +121,12 @@ export function Hero() {
               <span className="text-lime">✓</span> 0 animation library
             </figcaption>
           </figure>
-        </Reveal>
+        </div>
       </div>
 
       {/* Facts row + code window: the "spec sheet" under the hero */}
       <div className="container-page mt-16 grid grid-cols-1 gap-6 border-t border-line pt-8 lg:grid-cols-12 lg:gap-10">
-        <Reveal delay={400} className="lg:col-span-7">
+        <div className="hero-in lg:col-span-7" style={{ animationDelay: "400ms" }}>
           <ul className="grid grid-cols-2 gap-x-6 gap-y-5 sm:grid-cols-4 lg:grid-cols-2">
             {t.hero.meta.map((item, i) => (
               <li
@@ -149,34 +139,15 @@ export function Hero() {
               </li>
             ))}
           </ul>
-        </Reveal>
+        </div>
 
-        <Reveal delay={460} className="min-w-0 lg:col-span-5">
-          <div className="theme-dark animate-bob overflow-hidden rounded-xl border border-line shadow-[0_24px_60px_rgb(124_58_237/0.35)] [--bob-rotate:0deg] [animation-duration:8s]">
-            <div className="flex items-center gap-2 border-b border-line px-4 py-2.5">
-              <span className="size-2.5 rounded-full bg-red-400/80" />
-              <span className="size-2.5 rounded-full bg-yellow-400/80" />
-              <span className="size-2.5 rounded-full bg-emerald-400/80" />
-              <span className="ml-3 font-mono text-[11px] text-muted">src/hooks/useFlip.ts</span>
-            </div>
-            <pre className="overflow-x-auto p-4 font-mono text-[12px] leading-6">
-              <code>
-                {SNIPPET.map((line, i) => (
-                  <div key={i} className="flex">
-                    <span className="mr-4 w-4 shrink-0 text-right text-muted/60 select-none">{i + 1}</span>
-                    <span>
-                      {line.tokens.map(([kind, text], j) => (
-                        <span key={j} className={tokenColor[kind]}>
-                          {text}
-                        </span>
-                      ))}
-                    </span>
-                  </div>
-                ))}
-              </code>
-            </pre>
-          </div>
-        </Reveal>
+        <div className="hero-in min-w-0 lg:col-span-5" style={{ animationDelay: "460ms" }}>
+          <CodeWindow
+            filename="src/hooks/useFlip.ts"
+            lines={SNIPPET}
+            className="animate-bob [--bob-rotate:0deg] [animation-duration:8s]"
+          />
+        </div>
       </div>
     </section>
   );

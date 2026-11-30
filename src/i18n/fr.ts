@@ -1,21 +1,26 @@
 export const fr = {
+  meta: {
+    title: "Soufiane Ibnaïche — Développeur full stack React / TypeScript & IA agentique",
+    description: "Soufiane Ibnaïche — Développeur full stack React / TypeScript & IA agentique",
+  },
   nav: {
     projects: "Projets",
+    agentic: "Agentique",
     lab: "Lab",
-    journey: "Parcours",
+    product: "Mon plus",
     contact: "Contact",
     source: "Code du site",
     switchTo: "English",
   },
   hero: {
-    status: "Disponible · CDI ou freelance · full remote",
-    role: "Développeur Front-End React / TypeScript",
+    status: "Disponible · freelance ou CDI · remote / IDF / Tanger",
+    role: "Développeur full stack React / TypeScript & IA agentique",
     pitch:
-      "Je conçois des interfaces rapides, animées et maintenables. Je code depuis 2016 et je livre des projets React en production depuis 2023. J'automatise mon workflow avec des agents IA (Claude Code) et n8n.",
+      "Je développe des applications web en React, TypeScript et Node.js avec un workflow agentique : Claude Code, configuré avec mes propres règles, skills et hooks, intervient du ticket à la pull request. L'IA accélère la livraison, je garde la main sur l'architecture et la qualité.",
     ctaProjects: "Voir mes projets",
     ctaCv: "Télécharger mon CV",
     photoAlt: "Portrait de Soufiane Ibnaïche",
-    meta: ["Composants typés", "Animations accessibles", "Mobile-first", "Claude Code & n8n"],
+    meta: ["Composants typés", "Animations accessibles", "Mobile-first", "Claude Code & MCP"],
   },
   stack: {
     eyebrow: "Stack",
@@ -33,6 +38,40 @@ export const fr = {
     screenshot: "Capture d'écran du projet",
     open: "Voir le projet",
     close: "Fermer",
+  },
+  agentic: {
+    eyebrow: "Agentique",
+    title: "Du ticket à la pull request, avec des agents.",
+    flow: {
+      label: "Étapes du workflow",
+      steps: [
+        { title: "Ticket Notion", detail: "" },
+        { title: "start-ticket", detail: "branche" },
+        { title: "Claude Code", detail: "+ mes règles" },
+        { title: "Tests en CI", detail: "" },
+        { title: "PR relue", detail: "" },
+        { title: "Merge", detail: "" },
+      ],
+    },
+    skill: {
+      description: "Démarre un ticket Notion et prépare sa branche.",
+      steps: [
+        "Trouve le ticket sur le board. En cas de doute, demande.",
+        "Passe son statut en DOING.",
+        "Crée la branche <identifiant>-<slug> depuis dev, sinon main.",
+        "Rappelle le livrable attendu.",
+      ],
+    },
+    proof: {
+      label: "Tadara en chiffres",
+      stats: [
+        { value: "12", label: "jours" },
+        { value: "21", label: "pull requests" },
+        { value: "3", label: "dépôts" },
+      ],
+    },
+    conclusion: "Ce ne sont pas des prompts magiques : ce sont des règles écrites, des tests et une relecture humaine à chaque PR.",
+    training: "Formation Claude Code en entreprise (ViDev)",
   },
   lab: {
     eyebrow: "Lab",
@@ -57,47 +96,6 @@ export const fr = {
       steps: ["Composant", "Hook", "Contexte", "Interface"],
     },
   },
-  journey: {
-    eyebrow: "Parcours",
-    title: "Une pratique longue, une montée en compétence continue.",
-    items: [
-      {
-        date: "2016",
-        title: "Premières lignes de code",
-        text: "Autodidacte : Codecademy puis OpenClassrooms. Mes premiers dépôts GitHub datent de février 2016.",
-      },
-      {
-        date: "Avr. – oct. 2023",
-        title: "Titre professionnel — O'clock",
-        text: "Développeur d'application web et mobile : React, Node.js, PostgreSQL et travail en équipe Scrum.",
-      },
-      {
-        date: "2023 →",
-        title: "Freelance — Madapes Agency",
-        text: "Sites et applications web : du besoin à la mise en production, avec le tracking et l'acquisition.",
-      },
-      {
-        date: "2024",
-        title: "Formation intensive React — ViDev",
-        text: "Hooks avancés, design system, clean code et revue de code par un lead dev.",
-      },
-      {
-        date: "Janv. 2026",
-        title: "Formation Google Ads — Digibusiness",
-        text: "Accompagnement avec Moneeb Butt : structure de compte et Quality Score, campagnes Search, tracking des conversions, optimisation et pilotage du budget, Google Shopping et Performance Max.",
-      },
-      {
-        date: "2026",
-        title: "Colourpig — React / TypeScript / Shopify Hydrogen",
-        text: "Prototype livré en une semaine, puis migration vers Shopify Hydrogen.",
-      },
-      {
-        date: "2026",
-        title: "Claude Code en entreprise — ViDev (en cours)",
-        text: "Développement agentique : workflow d'agents IA front, back, tests, review et DevOps. CLAUDE.md, skills, hooks, sub-agents, MCP, reviews de PR et déploiement automatisés.",
-      },
-    ],
-  },
   product: {
     eyebrow: "Mon plus",
     title: "Un développeur qui pense produit et conversion.",
@@ -116,8 +114,8 @@ export const fr = {
   },
   contact: {
     eyebrow: "Contact",
-    title: "Un poste React en full remote ? Parlons-en.",
-    text: "Je suis disponible immédiatement, en CDI comme en freelance.",
+    title: "Un projet React / Node ou IA agentique ? Parlons-en.",
+    text: "Disponible en freelance ou en CDI : télétravail, hybride en Île-de-France ou Tanger.",
     linkedin: "Écrire sur LinkedIn",
     email: "M'envoyer un e-mail",
   },

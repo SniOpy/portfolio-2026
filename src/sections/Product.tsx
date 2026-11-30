@@ -10,7 +10,7 @@ export function Product() {
   const { t } = useI18n();
 
   return (
-    <section aria-labelledby="product-title" className="py-24 md:py-32">
+    <section id="product" aria-labelledby="product-title" className="scroll-mt-20 py-24 md:py-32">
       <div className="container-page">
         <SectionHeader id="product-title" index="04" eyebrow={t.product.eyebrow} title={t.product.title} />
 
