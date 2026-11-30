@@ -33,13 +33,13 @@ src/
 | `useScrollProgress` | Writes scroll progress to a `--progress` CSS variable | Scroll-driven effects with **zero React re-renders** |
 | `useMagnetic` | Pointer-following buttons via the `translate` property in `requestAnimationFrame` | No re-renders, composes with other transforms |
 | `useInView` | Single `IntersectionObserver` per element | Powers `<Reveal />` |
-| `useTypeLoop` | Type → hold → erase → retype loop (state machine, one timeout at a time), new colour each cycle | Pauses off-screen; screen readers get the full name once |
+| `useTypeLoop` | Hold → erase → retype loop (state machine, one timeout at a time), new colour each cycle | Pauses off-screen; screen readers get the full name once |
 | `Spring` (`lib/spring.ts`) | Damped-spring physics (Hooke + damping, semi-implicit Euler), frame-rate independent | Natural motion for tilt and glare, no library |
 | `useTilt` | 3D card tilt + glare driven by five springs, written to CSS variables | Zero re-renders while hovering |
 | `ProjectDialog` | Shared-element transition: the card image morphs into the dialog (FLIP), reversed on close | Accessible modal: focus trap, Escape, focus restore, scroll lock |
 | `Stack` marquee | Speed and direction follow scroll velocity (low-pass filtered), skews with the "wind" | One rAF loop, no keyframes |
 | `SplitReveal` | Words rise out of clipping masks with a stagger | Screen readers get the plain sentence |
-| `useScramble` | Text decodes from random glyphs, replays on hover | Final text reserves the layout: no shift |
+| `useScramble` | Text decodes from random glyphs on language switch, replays on hover | Final text reserves the layout: no shift |
 | `useCountUp` | Ease-out-expo counter, `Intl.NumberFormat` per locale | Triggered once in view |
 | `usePrefersReducedMotion` | `useSyncExternalStore` over `matchMedia` | Every animation respects the OS “reduce motion” setting |
 

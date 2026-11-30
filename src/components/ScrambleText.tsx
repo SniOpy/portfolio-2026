@@ -8,7 +8,7 @@ interface ScrambleTextProps {
   textClassName?: string;
 }
 
-/** Text that "decodes" itself on mount and again on hover / focus. */
+/** Text that "decodes" itself when it changes and again on hover / focus. */
 export function ScrambleText({ text, className, textClassName }: ScrambleTextProps) {
   const { output, replay } = useScramble(text);
 

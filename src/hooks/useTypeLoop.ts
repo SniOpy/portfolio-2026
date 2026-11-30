@@ -15,8 +15,9 @@ interface Options {
 }
 
 /**
- * Infinite type → hold → delete → wait loop, driven by a tiny state machine
- * (one timeout at a time, cleaned up on every transition).
+ * Infinite hold → delete → wait → type loop, driven by a tiny state machine
+ * (one timeout at a time, cleaned up on every transition). The word starts
+ * fully typed, so it is readable on the first frame.
  * Returns how many characters are visible and the current cycle index,
  * so callers can change style on each new cycle.
  */
@@ -25,8 +26,8 @@ export function useTypeLoop(
   { typeSpeed = 130, deleteSpeed = 70, hold = 1800, wait = 400, paused = false }: Options = {},
 ): { count: number; cycle: number } {
   const reduced = usePrefersReducedMotion();
-  const [phase, setPhase] = useState<Phase>("typing");
-  const [count, setCount] = useState(0);
+  const [phase, setPhase] = useState<Phase>("holding");
+  const [count, setCount] = useState(text.length);
   const [cycle, setCycle] = useState(0);
 
   useEffect(() => {

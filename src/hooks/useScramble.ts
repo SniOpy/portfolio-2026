@@ -11,6 +11,7 @@ export function useScramble(text: string, { duration = 900 } = {}) {
   const reduced = usePrefersReducedMotion();
   const [output, setOutput] = useState(text);
   const frame = useRef(0);
+  const previous = useRef(text);
 
   const replay = useCallback(() => {
     if (reduced) return;
@@ -31,9 +32,13 @@ export function useScramble(text: string, { duration = 900 } = {}) {
     frame.current = requestAnimationFrame(tick);
   }, [text, duration, reduced]);
 
+  // Not on mount (the text must be readable right away), only when it changes.
   useEffect(() => {
     setOutput(text);
-    replay();
+    if (previous.current !== text) {
+      previous.current = text;
+      replay();
+    }
     return () => cancelAnimationFrame(frame.current);
   }, [text, replay]);
 
