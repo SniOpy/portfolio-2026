@@ -5,7 +5,9 @@ export const fr = {
   },
   nav: {
     projects: "Projets",
+    agentic: "Agentique",
     lab: "Lab",
+    product: "Mon plus",
     journey: "Parcours",
     contact: "Contact",
     source: "Code du site",
@@ -37,6 +39,39 @@ export const fr = {
     screenshot: "Capture d'écran du projet",
     open: "Voir le projet",
     close: "Fermer",
+  },
+  agentic: {
+    eyebrow: "Agentique",
+    title: "Du ticket à la pull request, avec des agents.",
+    flow: {
+      label: "Étapes du workflow",
+      steps: [
+        { title: "Ticket Notion", detail: "" },
+        { title: "start-ticket", detail: "branche" },
+        { title: "Claude Code", detail: "+ mes règles" },
+        { title: "Tests en CI", detail: "" },
+        { title: "PR relue", detail: "" },
+        { title: "Merge", detail: "" },
+      ],
+    },
+    skill: {
+      description: "Démarre un ticket Notion et prépare sa branche.",
+      steps: [
+        "Trouve le ticket sur le board. En cas de doute, demande.",
+        "Passe son statut en DOING.",
+        "Crée la branche <identifiant>-<slug> depuis dev, sinon main.",
+        "Rappelle le livrable attendu.",
+      ],
+    },
+    proof: {
+      label: "Tadara en chiffres",
+      stats: [
+        { value: "12", label: "jours" },
+        { value: "21", label: "pull requests" },
+        { value: "3", label: "dépôts" },
+      ],
+    },
+    conclusion: "Ce ne sont pas des prompts magiques : ce sont des règles écrites, des tests et une relecture humaine à chaque PR.",
   },
   lab: {
     eyebrow: "Lab",

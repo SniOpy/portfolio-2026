@@ -1,5 +1,6 @@
 import { useRef } from "react";
 import { ButtonLink } from "../components/Button";
+import { CodeWindow, type CodeLine } from "../components/CodeWindow";
 import { ArrowDown, Download, GitHub } from "../components/icons";
 import { ScrambleText } from "../components/ScrambleText";
 import { TypedName } from "../components/TypedName";
@@ -8,23 +9,15 @@ import { usePointerParallax } from "../hooks/usePointerParallax";
 import { useI18n } from "../i18n/context";
 
 /** Simplified excerpt of this repository's src/hooks/useFlip.ts. */
-const SNIPPET = [
-  { tokens: [["kw", "export function "], ["fn", "useFlip"], ["tx", "(deps) {"]] },
-  { tokens: [["tx", "  "], ["kw", "const "], ["tx", "reduced = "], ["fn", "usePrefersReducedMotion"], ["tx", "();"]] },
-  { tokens: [["fn", "  useLayoutEffect"], ["tx", "(() => {"]] },
-  { tokens: [["cm", "    // First → Last → Invert → Play"]] },
-  { tokens: [["tx", "    node."], ["fn", "animate"], ["tx", "(["], ["st", "{ transform }"], ["tx", ", "], ["st", "{ none }"], ["tx", "]);"]] },
-  { tokens: [["tx", "  }, deps);"]] },
-  { tokens: [["tx", "}"]] },
-] as const;
-
-const tokenColor = {
-  kw: "text-secondary",
-  fn: "text-accent",
-  st: "text-emerald-300",
-  cm: "text-muted italic",
-  tx: "text-soft",
-} as const;
+const SNIPPET: CodeLine[] = [
+  [["kw", "export function "], ["fn", "useFlip"], ["tx", "(deps) {"]],
+  [["tx", "  "], ["kw", "const "], ["tx", "reduced = "], ["fn", "usePrefersReducedMotion"], ["tx", "();"]],
+  [["fn", "  useLayoutEffect"], ["tx", "(() => {"]],
+  [["cm", "    // First → Last → Invert → Play"]],
+  [["tx", "    node."], ["fn", "animate"], ["tx", "(["], ["st", "{ transform }"], ["tx", ", "], ["st", "{ none }"], ["tx", "]);"]],
+  [["tx", "  }, deps);"]],
+  [["tx", "}"]],
+];
 
 const FACT_COLORS = ["#7c3aed", "#ec4899", "#06b6d4", "#f59e0b"];
 
@@ -149,30 +142,11 @@ export function Hero() {
         </div>
 
         <div className="hero-in min-w-0 lg:col-span-5" style={{ animationDelay: "460ms" }}>
-          <div className="theme-dark animate-bob overflow-hidden rounded-xl border border-line shadow-[0_24px_60px_rgb(124_58_237/0.35)] [--bob-rotate:0deg] [animation-duration:8s]">
-            <div className="flex items-center gap-2 border-b border-line px-4 py-2.5">
-              <span className="size-2.5 rounded-full bg-red-400/80" />
-              <span className="size-2.5 rounded-full bg-yellow-400/80" />
-              <span className="size-2.5 rounded-full bg-emerald-400/80" />
-              <span className="ml-3 font-mono text-[11px] text-muted">src/hooks/useFlip.ts</span>
-            </div>
-            <pre className="overflow-x-auto p-4 font-mono text-[12px] leading-6">
-              <code>
-                {SNIPPET.map((line, i) => (
-                  <div key={i} className="flex">
-                    <span className="mr-4 w-4 shrink-0 text-right text-muted/60 select-none">{i + 1}</span>
-                    <span>
-                      {line.tokens.map(([kind, text], j) => (
-                        <span key={j} className={tokenColor[kind]}>
-                          {text}
-                        </span>
-                      ))}
-                    </span>
-                  </div>
-                ))}
-              </code>
-            </pre>
-          </div>
+          <CodeWindow
+            filename="src/hooks/useFlip.ts"
+            lines={SNIPPET}
+            className="animate-bob [--bob-rotate:0deg] [animation-duration:8s]"
+          />
         </div>
       </div>
     </section>

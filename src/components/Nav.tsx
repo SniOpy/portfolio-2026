@@ -36,8 +36,9 @@ export function Nav() {
 
   const links = [
     { href: "#projects", label: t.nav.projects, index: "01" },
-    { href: "#lab", label: t.nav.lab, index: "02" },
-    { href: "#journey", label: t.nav.journey, index: "03" },
+    { href: "#agentic", label: t.nav.agentic, index: "02" },
+    { href: "#lab", label: t.nav.lab, index: "03" },
+    { href: "#product", label: t.nav.product, index: "04" },
     { href: "#contact", label: t.nav.contact, index: "05" },
   ];
 
@@ -58,7 +59,7 @@ export function Nav() {
           <span className="text-primary">{" />"}</span>
         </a>
 
-        <ul className="hidden items-center gap-8 text-sm text-soft md:flex">
+        <ul className="hidden items-center gap-5 text-sm whitespace-nowrap text-soft md:flex lg:gap-8">
           {links.map((link) => (
             <li key={link.href}>
               <a href={link.href} className="group inline-flex items-baseline gap-1.5 transition-colors hover:text-ink">
@@ -70,7 +71,7 @@ export function Nav() {
         </ul>
 
         <div className="flex items-center gap-2">
-          <a href={site.sourceCode} target="_blank" rel="noopener noreferrer" className={cn(control, "hidden sm:inline-flex")}>
+          <a href={site.sourceCode} target="_blank" rel="noopener noreferrer" className={cn(control, "hidden whitespace-nowrap sm:inline-flex md:hidden lg:inline-flex")}>
             <Code width={14} height={14} />
             {t.nav.source}
           </a>

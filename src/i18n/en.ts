@@ -7,7 +7,9 @@ export const en: Dict = {
   },
   nav: {
     projects: "Projects",
+    agentic: "Agentic",
     lab: "Lab",
+    product: "My edge",
     journey: "Journey",
     contact: "Contact",
     source: "Site source",
@@ -38,6 +40,39 @@ export const en: Dict = {
     screenshot: "Screenshot of the project",
     open: "View project",
     close: "Close",
+  },
+  agentic: {
+    eyebrow: "Agentic",
+    title: "From ticket to pull request, with agents.",
+    flow: {
+      label: "Workflow steps",
+      steps: [
+        { title: "Notion ticket", detail: "" },
+        { title: "start-ticket", detail: "branch" },
+        { title: "Claude Code", detail: "+ my rules" },
+        { title: "Tests in CI", detail: "" },
+        { title: "Reviewed PR", detail: "" },
+        { title: "Merge", detail: "" },
+      ],
+    },
+    skill: {
+      description: "Starts a Notion ticket and sets up its branch.",
+      steps: [
+        "Find the ticket on the board. When in doubt, ask.",
+        "Move its status to DOING.",
+        "Create the <identifier>-<slug> branch from dev, else main.",
+        "Recall the expected deliverable.",
+      ],
+    },
+    proof: {
+      label: "Tadara in numbers",
+      stats: [
+        { value: "12", label: "days" },
+        { value: "21", label: "pull requests" },
+        { value: "3", label: "repositories" },
+      ],
+    },
+    conclusion: "No magic prompts: written rules, tests and a human review on every PR.",
   },
   lab: {
     eyebrow: "Lab",
