@@ -247,7 +247,6 @@ export const stack = [
   "Git / GitHub",
   "Claude Code",
   "MCP",
-  "n8n",
   "Google Ads",
   "GA4 / GTM",
 ] as const;

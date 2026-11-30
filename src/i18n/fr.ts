@@ -1,4 +1,8 @@
 export const fr = {
+  meta: {
+    title: "Soufiane Ibnaïche — Développeur full stack React / TypeScript & IA agentique",
+    description: "Soufiane Ibnaïche — Développeur full stack React / TypeScript & IA agentique",
+  },
   nav: {
     projects: "Projets",
     lab: "Lab",
@@ -8,14 +12,14 @@ export const fr = {
     switchTo: "English",
   },
   hero: {
-    status: "Disponible · CDI ou freelance · full remote",
-    role: "Développeur Front-End React / TypeScript",
+    status: "Disponible · freelance ou CDI · remote / IDF / Tanger",
+    role: "Développeur full stack React / TypeScript & IA agentique",
     pitch:
-      "Je conçois des interfaces rapides, animées et maintenables. Je code depuis 2016 et je livre des projets React en production depuis 2023. J'automatise mon workflow avec des agents IA (Claude Code) et n8n.",
+      "Je développe des applications web en React, TypeScript et Node.js avec un workflow agentique : Claude Code, configuré avec mes propres règles, skills et hooks, intervient du ticket à la pull request. L'IA accélère la livraison, je garde la main sur l'architecture et la qualité.",
     ctaProjects: "Voir mes projets",
     ctaCv: "Télécharger mon CV",
     photoAlt: "Portrait de Soufiane Ibnaïche",
-    meta: ["Composants typés", "Animations accessibles", "Mobile-first", "Claude Code & n8n"],
+    meta: ["Composants typés", "Animations accessibles", "Mobile-first", "Claude Code & MCP"],
   },
   stack: {
     eyebrow: "Stack",

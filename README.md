@@ -1,6 +1,6 @@
 # Portfolio — Soufiane Ibnaïche
 
-Front-End Developer — React / TypeScript. Bilingual (FR / EN) portfolio built with **React 19, TypeScript (strict), Vite and Tailwind CSS v4** — and **no animation library**: every animation is a small custom hook.
+Full-stack React / TypeScript developer & agentic AI. Bilingual (FR / EN) portfolio built with **React 19, TypeScript (strict), Vite and Tailwind CSS v4** — and **no animation library**: every animation is a small custom hook.
 
 ## Getting started
 

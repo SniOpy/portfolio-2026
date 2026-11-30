@@ -35,6 +35,9 @@ export function I18nProvider({ children }: { children: ReactNode }) {
 
   useEffect(() => {
     document.documentElement.lang = locale;
+    const { title, description } = DICTIONARIES[locale].meta;
+    document.title = title;
+    document.querySelector('meta[name="description"]')?.setAttribute("content", description);
   }, [locale]);
 
   const value = useMemo<I18nValue>(

@@ -1,6 +1,10 @@
 import type { Dict } from "./fr";
 
 export const en: Dict = {
+  meta: {
+    title: "Soufiane Ibnaïche — Full-stack React / TypeScript developer & agentic AI",
+    description: "Soufiane Ibnaïche — Full-stack React / TypeScript developer & agentic AI",
+  },
   nav: {
     projects: "Projects",
     lab: "Lab",
@@ -10,14 +14,14 @@ export const en: Dict = {
     switchTo: "Français",
   },
   hero: {
-    status: "Available · full-time or freelance · fully remote",
-    role: "Front-End Developer — React / TypeScript",
+    status: "Available · freelance or permanent · remote / Paris region / Tangier",
+    role: "Full-stack React / TypeScript developer & agentic AI",
     pitch:
-      "I build fast, animated and maintainable interfaces. I've been coding since 2016 and shipping React projects to production since 2023. I automate my workflow with AI agents (Claude Code) and n8n.",
+      "I build web applications with React, TypeScript and Node.js using an agentic workflow: Claude Code, set up with my own rules, skills and hooks, works from the ticket to the pull request. AI speeds up delivery; I stay in charge of architecture and quality.",
     ctaProjects: "See my projects",
     ctaCv: "Download my resume",
     photoAlt: "Portrait of Soufiane Ibnaïche",
-    meta: ["Typed components", "Accessible motion", "Mobile-first", "Claude Code & n8n"],
+    meta: ["Typed components", "Accessible motion", "Mobile-first", "Claude Code & MCP"],
   },
   stack: {
     eyebrow: "Stack",
