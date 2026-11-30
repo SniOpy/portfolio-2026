@@ -11,6 +11,6 @@ export const site = {
   sourceCode: "https://github.com/SniOpy/portfolio-2026",
   /** ATS CV in /public, one PDF per language. */
   cv: { fr: "/cv-soufiane-ibnaiche.pdf", en: "/cv-soufiane-ibnaiche-en.pdf" },
-  /** Optional: add a public contact email to show a mailto button. */
-  email: "",
+  /** Public contact address, shown as a mailto button. */
+  email: "soufianeibna@gmail.com",
 } as const;

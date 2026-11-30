@@ -114,8 +114,8 @@ export const fr = {
   },
   contact: {
     eyebrow: "Contact",
-    title: "Un poste React en full remote ? Parlons-en.",
-    text: "Je suis disponible immédiatement, en CDI comme en freelance.",
+    title: "Un projet React / Node ou IA agentique ? Parlons-en.",
+    text: "Disponible en freelance ou en CDI : télétravail, hybride en Île-de-France ou Tanger.",
     linkedin: "Écrire sur LinkedIn",
     email: "M'envoyer un e-mail",
   },

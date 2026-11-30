@@ -115,8 +115,8 @@ export const en: Dict = {
   },
   contact: {
     eyebrow: "Contact",
-    title: "A fully remote React role? Let's talk.",
-    text: "Available right away, for a full-time position or freelance.",
+    title: "A React / Node or agentic AI project? Let's talk.",
+    text: "Available for freelance or permanent work: remote, hybrid in the Paris region, or Tangier.",
     linkedin: "Message me on LinkedIn",
     email: "Send me an email",
   },

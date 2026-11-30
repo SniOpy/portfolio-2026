@@ -47,3 +47,9 @@ export const Code = (p: SVGProps<SVGSVGElement>) => (
     <path d="m16 18 6-6-6-6M8 6l-6 6 6 6" />
   </svg>
 );
+
+export const Mail = (p: SVGProps<SVGSVGElement>) => (
+  <svg {...base} {...p}>
+    <path d="M3 6h18v12H3zM3 7l9 7 9-7" />
+  </svg>
+);
