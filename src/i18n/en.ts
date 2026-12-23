@@ -159,7 +159,7 @@ export const en: Dict = {
     },
     languages: {
       label: "Languages",
-      items: ["French: native", "English: B1 to B2"],
+      items: ["English: B1 to B2"],
     },
   },
   contact: {

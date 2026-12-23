@@ -158,7 +158,7 @@ export const fr = {
     },
     languages: {
       label: "Langues",
-      items: ["Français : natif", "Anglais : B1 vers B2"],
+      items: ["Anglais : B1 vers B2"],
     },
   },
   contact: {
