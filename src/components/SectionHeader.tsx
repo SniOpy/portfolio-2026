@@ -8,7 +8,8 @@ export const CHAPTER_COLORS: Record<string, string> = {
   "02": "var(--color-pink)",
   "03": "#0891b2", // darker cyan/amber: keep 3:1 as large text on light
   "04": "#d97706",
-  "05": "var(--color-lime)",
+  "05": "#4d7c0f", // dark lime: lime itself is too light as text on light
+  "06": "var(--color-lime)",
 };
 
 interface SectionHeaderProps {

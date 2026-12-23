@@ -18,7 +18,7 @@ export function Contact() {
       <div className="container-page grid gap-6 border-t-[3px] border-lime pt-6 md:grid-cols-[180px_1fr] md:gap-10">
         <Reveal>
           <p className="flex items-baseline gap-3 font-mono text-xs tracking-[0.16em] text-muted uppercase">
-            <span className="font-display text-5xl leading-none font-extrabold tracking-tight text-lime">05</span>
+            <span className="font-display text-5xl leading-none font-extrabold tracking-tight text-lime">06</span>
             {t.contact.eyebrow}
           </p>
         </Reveal>

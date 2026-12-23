@@ -10,6 +10,7 @@ export const en: Dict = {
     agentic: "Agentic",
     lab: "Lab",
     product: "My edge",
+    skills: "Skills",
     contact: "Contact",
     source: "Site source",
     switchTo: "Français",
@@ -112,6 +113,53 @@ export const en: Dict = {
         { label: "Ad budget", value: "€2,000 / month" },
         { label: "Duration", value: "6 months" },
       ],
+    },
+  },
+  skills: {
+    eyebrow: "Skills",
+    title: "What I can do, and where I did it.",
+    intro: "Skills drawn from my production projects and my clients, not from a keyword list.",
+    hard: {
+      label: "Hard skills",
+      groups: [
+        {
+          title: "Front-end",
+          items: ["React", "TypeScript", "Vite", "Tailwind CSS", "Shopify Hydrogen", "Design implementation", "Accessible animations"],
+        },
+        {
+          title: "Back-end",
+          items: ["Node.js", "Express", "Fastify", "REST APIs", "PostgreSQL", "Prisma", "Zod", "JWT", "Layered architecture"],
+        },
+        {
+          title: "Agentic AI",
+          items: ["Claude Code", "Rules, skills, agents, hooks", "MCP", "Ticket-to-PR workflow", "Test agents", "Tickets with business rules"],
+        },
+        {
+          title: "Quality and deployment",
+          items: ["Manual smoke tests", "Automated smoke tests (Playwright)", "Git / GitHub", "Multi-repo setup", "Vercel", "Cloudflare Pages", "Render", "Notion"],
+        },
+        {
+          title: "Digital marketing",
+          items: ["Google Ads", "GA4 / GTM", "Conversion tracking", "Conversion-focused landing pages"],
+        },
+      ],
+    },
+    soft: {
+      label: "Soft skills",
+      items: [
+        { title: "Autonomy", proof: "I built the whole Tadara site on my own, front and back, in 12 days." },
+        { title: "Entrepreneurial mindset", proof: "I founded Madapes Agency in 2024 and manage my own clients." },
+        { title: "Client relations and teaching", proof: "I work with non-technical clients and turn their needs into technical solutions." },
+        { title: "Results-driven", proof: "I think in conversions and return on investment, not only in code." },
+        { title: "Proactive", proof: "For Colourpig, I proposed a React prototype, then a Shopify Hydrogen integration." },
+        { title: "Rigour and organisation", proof: "I work ticket by ticket, with a structured workflow and written conventions." },
+        { title: "Transparency", proof: "Accounts and subscriptions are in the client's name, so they stay independent." },
+        { title: "Continuous learning", proof: "Training at O'Clock, ViDev (React, Claude Code for companies) and Digibusiness (Google Ads)." },
+      ],
+    },
+    languages: {
+      label: "Languages",
+      items: ["French: native", "English: B1 to B2"],
     },
   },
   contact: {

@@ -39,7 +39,8 @@ export function Nav() {
     { href: "#agentic", label: t.nav.agentic, index: "02" },
     { href: "#lab", label: t.nav.lab, index: "03" },
     { href: "#product", label: t.nav.product, index: "04" },
-    { href: "#contact", label: t.nav.contact, index: "05" },
+    { href: "#skills", label: t.nav.skills, index: "05" },
+    { href: "#contact", label: t.nav.contact, index: "06" },
   ];
 
   const control =
