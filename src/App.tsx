@@ -9,6 +9,7 @@ import { Hero } from "./sections/Hero";
 import { Lab } from "./sections/Lab";
 import { Product } from "./sections/Product";
 import { Projects } from "./sections/Projects";
+import { Skills } from "./sections/Skills";
 import { Stack } from "./sections/Stack";
 
 export function App() {
@@ -33,6 +34,7 @@ export function App() {
         <Agentic />
         <Lab />
         <Product />
+        <Skills />
         <Contact />
       </main>
       <footer className="theme-dark border-t border-line py-8">
