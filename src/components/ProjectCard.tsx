@@ -95,7 +95,7 @@ export function ProjectCard({ project, onOpen, active }: ProjectCardProps) {
           active && "invisible",
         )}
       >
-        <Artwork project={project} alt="" />
+        <Artwork project={project} alt={project.imageAlt ? pick(project.imageAlt) : ""} />
         <span className="absolute right-3 bottom-3 translate-y-2 rounded-md bg-(--accent) px-3 py-1.5 font-mono text-xs font-semibold text-ink opacity-0 transition-[opacity,translate] duration-300 group-hover:translate-y-0 group-hover:opacity-100">
           {t.projects.open} ↗
         </span>

@@ -9,7 +9,7 @@ export function Contact() {
   const { t } = useI18n();
 
   return (
-    <section id="contact" aria-labelledby="contact-title" className="theme-dark relative isolate scroll-mt-20 overflow-hidden pt-24 md:pt-36">
+    <section id="contact" aria-labelledby="contact-title" className="theme-dark relative isolate scroll-mt-20 overflow-hidden py-24 md:py-36">
       <div aria-hidden className="absolute inset-0 -z-10">
         <div className="blob top-[-20%] right-[-5%] size-[600px] bg-primary/50" />
         <div className="blob bottom-[-10%] left-[-10%] size-[520px] bg-fuchsia/35 [animation-delay:-8s]" />
@@ -43,22 +43,6 @@ export function Contact() {
               </ButtonLink>
             </div>
           </Reveal>
-        </div>
-      </div>
-
-      {/* Giant outlined marquee closing the page */}
-      <div aria-hidden className="mt-24 overflow-hidden border-t border-line py-6 md:mt-32">
-        <div className="flex w-max animate-marquee">
-          {[0, 1].map((copy) => (
-            <p key={copy} className="flex shrink-0 items-center font-display text-[clamp(3.5rem,10vw,9rem)] leading-none font-extrabold uppercase">
-              {Array.from({ length: 4 }, (_, i) => (
-                <span key={i} className="flex items-center">
-                  <span className={i % 2 === 0 ? "text-outline" : "text-shimmer"}>{t.contact.eyebrow}</span>
-                  <span className="mx-8 text-[0.5em] text-lime">✦</span>
-                </span>
-              ))}
-            </p>
-          ))}
         </div>
       </div>
     </section>

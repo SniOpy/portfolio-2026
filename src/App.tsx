@@ -4,13 +4,12 @@ import { site } from "./data/site";
 import { useSpotlight } from "./hooks/useSpotlight";
 import { useI18n } from "./i18n/context";
 import { Agentic } from "./sections/Agentic";
+import { Ai } from "./sections/Ai";
 import { Contact } from "./sections/Contact";
 import { Hero } from "./sections/Hero";
-import { Lab } from "./sections/Lab";
 import { Product } from "./sections/Product";
 import { Projects } from "./sections/Projects";
 import { Skills } from "./sections/Skills";
-import { Stack } from "./sections/Stack";
 
 export function App() {
   const { t } = useI18n();
@@ -29,12 +28,11 @@ export function App() {
       <Nav />
       <main>
         <Hero />
-        <Stack />
         <Projects />
-        <Agentic />
-        <Lab />
-        <Product />
         <Skills />
+        <Ai />
+        <Agentic />
+        <Product />
         <Contact />
       </main>
       <footer className="theme-dark border-t border-line py-8">

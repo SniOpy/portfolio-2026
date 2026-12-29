@@ -2,14 +2,14 @@ import type { Dict } from "./fr";
 
 export const en: Dict = {
   meta: {
-    title: "Soufiane Ibnaïche — Full-stack React / TypeScript developer & agentic AI",
-    description: "Soufiane Ibnaïche — Full-stack React / TypeScript developer & agentic AI",
+    title: "Soufiane Ibnaïche — Full-stack agentic developer · React / Node.js / TypeScript",
+    description: "Soufiane Ibnaïche — Full-stack agentic developer · React / Node.js / TypeScript",
   },
   nav: {
     projects: "Projects",
-    agentic: "Agentic",
-    lab: "Lab",
-    product: "My edge",
+    agentic: "Technical",
+    ai: "AI",
+    product: "Extra edge",
     skills: "Skills",
     contact: "Contact",
     source: "Site source",
@@ -17,13 +17,13 @@ export const en: Dict = {
   },
   hero: {
     status: "Available · freelance or permanent · remote / Paris region / Tangier",
-    role: "Full-stack React / TypeScript developer & agentic AI",
+    role: "Full-stack agentic developer · React / Node.js / TypeScript",
     pitch:
-      "I build web applications with React, TypeScript and Node.js using an agentic workflow: Claude Code, set up with my own rules, skills and hooks, works from the ticket to the pull request. AI speeds up delivery; I stay in charge of architecture and quality.",
+      "Freelance React / Node.js / TypeScript web developer. I deliver complete applications with the help of AI (Claude Code), within a framework I set up: automated checks, tests written before the code, and my own review before every release.",
     ctaProjects: "See my projects",
     ctaCv: "Download my resume",
     photoAlt: "Portrait of Soufiane Ibnaïche",
-    meta: ["Typed components", "Accessible motion", "Mobile-first", "Claude Code & MCP"],
+    meta: ["Agency founded in 2023", "Trained at O'Clock and ViDev", "Tadara, a live project", "Accounts in the client's name"],
   },
   stack: {
     eyebrow: "Stack",
@@ -42,11 +42,37 @@ export const en: Dict = {
     open: "View project",
     close: "Close",
   },
+  ai: {
+    eyebrow: "AI",
+    title: "How I use AI.",
+    intro: "AI is my assistant, not my replacement. I use it to move faster on writing code and on repetitive tasks, with instructions I wrote myself.",
+    points: [
+      { title: "I decide", text: "How the project is built remains my call." },
+      { title: "I check", text: "I review the work before it goes online." },
+      { title: "I own the result", text: "If something is wrong, it is mine to fix." },
+    ],
+  },
   agentic: {
-    eyebrow: "Agentic",
-    title: "From ticket to pull request, with agents.",
+    eyebrow: "Technical",
+    title: "For technical readers: a harness around Claude Code.",
+    toolsLabel: "Stack and tools",
+    sourceLabel: "See the code of this site",
+    harness: {
+      title: "The harness and its guardrails",
+      intro: "I don't let the agent run unchecked: I design the frame that says what it must do, what it is not allowed to do and how its work is checked.",
+      items: [
+        { title: "Written rules", text: "A CLAUDE.md file and skills give the agent the project conventions and the steps to follow." },
+        { title: "Hooks", text: "Automatic checks block a mistake before it gets into the code." },
+        { title: "Permissions", text: "I set what the agent may do on its own and what it may not." },
+        { title: "Subagents", text: "Specialised agents handle specific tasks, such as testing." },
+        { title: "Tests before code", text: "Tests are written first, then the code has to make them pass." },
+        { title: "QA agent and review", text: "A tester agent explores the app, and I review before it goes online." },
+      ],
+      proof: "On Kommit: 14 mistakes blocked before they got into the code, and over 100 tests written before the code.",
+    },
     flow: {
       label: "Workflow steps",
+      title: "From ticket to pull request",
       steps: [
         { title: "Notion ticket", detail: "" },
         { title: "start-ticket", detail: "branch" },
@@ -68,7 +94,6 @@ export const en: Dict = {
     proof: {
       label: "Tadara in numbers",
       stats: [
-        { value: "12", label: "days" },
         { value: "21", label: "pull requests" },
         { value: "3", label: "repositories" },
       ],
@@ -76,32 +101,9 @@ export const en: Dict = {
     conclusion: "No magic prompts: written rules, tests and a human review on every PR.",
     training: "Claude Code corporate training (ViDev)",
   },
-  lab: {
-    eyebrow: "Lab",
-    title: "Three demos to judge my React animations.",
-    intro:
-      "No animation library: only custom hooks (FLIP, pointer events, scroll progress) that respect the “reduce motion” setting.",
-    shade: {
-      title: "Shade picker",
-      hint: "Inspired by the Colourpig project: shared indicator animated with FLIP.",
-      label: "Shade",
-    },
-    reorder: {
-      title: "Reorderable list",
-      hint: "Drag the cards, or use ↑ ↓ on the keyboard.",
-      moveUp: "Move up",
-      moveDown: "Move down",
-      items: ["Understand the need", "Design", "Build", "Test", "Ship"],
-    },
-    scroll: {
-      title: "Scroll-driven animation",
-      hint: "Scroll progress drives every card (useScrollProgress).",
-      steps: ["Component", "Hook", "Context", "Interface"],
-    },
-  },
   product: {
-    eyebrow: "My edge",
-    title: "A developer who thinks in product and conversion.",
+    eyebrow: "Extra edge",
+    title: "Google Ads and client acquisition: I think product and conversion.",
     text: "I run Google Ads campaigns for several clients through my agency, and I went deeper in January 2026 with a training at Digibusiness. It shapes the way I build: I know what makes an interface convert, I set up conversion tracking (GA4, Google Tag Manager) and I measure the impact of what I ship.",
     caseText: "One example among my clients: a service business. With a €2,000 monthly budget, its campaigns generated quote requests of up to €120,000 in six months.",
     agency: "See my agency",
@@ -117,46 +119,53 @@ export const en: Dict = {
   },
   skills: {
     eyebrow: "Skills",
-    title: "What I can do, and where I did it.",
-    intro: "Skills drawn from my production projects and my clients, not from a keyword list.",
-    hard: {
-      label: "Hard skills",
-      groups: [
-        {
-          title: "Front-end",
-          items: ["React", "TypeScript", "Vite", "Tailwind CSS", "Shopify Hydrogen", "Design implementation", "Accessible animations"],
-        },
-        {
-          title: "Back-end",
-          items: ["Node.js", "Express", "Fastify", "REST APIs", "PostgreSQL", "Prisma", "Zod", "JWT", "Layered architecture"],
-        },
-        {
-          title: "Agentic AI",
-          items: ["Claude Code", "Rules, skills, agents, hooks", "MCP", "Ticket-to-PR workflow", "Test agents", "Tickets with business rules"],
-        },
-        {
-          title: "Quality and deployment",
-          items: ["Manual smoke tests", "Automated smoke tests (Playwright)", "Git / GitHub", "Multi-repo setup", "Vercel", "Cloudflare Pages", "Render", "Notion"],
-        },
-        {
-          title: "Digital marketing",
-          items: ["Google Ads", "GA4 / GTM", "Conversion tracking", "Conversion-focused landing pages"],
-        },
-      ],
-    },
-    soft: {
-      label: "Soft skills",
-      items: [
-        { title: "Autonomy", proof: "I built the whole Tadara site on my own, front and back, in 12 days." },
-        { title: "Entrepreneurial mindset", proof: "I founded Madapes Agency in 2024 and manage my own clients." },
-        { title: "Client relations and teaching", proof: "I work with non-technical clients and turn their needs into technical solutions." },
-        { title: "Results-driven", proof: "I think in conversions and return on investment, not only in code." },
-        { title: "Proactive", proof: "For Colourpig, I proposed a React prototype, then a Shopify Hydrogen integration." },
-        { title: "Rigour and organisation", proof: "I work ticket by ticket, with a structured workflow and written conventions." },
-        { title: "Transparency", proof: "Accounts and subscriptions are in the client's name, so they stay independent." },
-        { title: "Continuous learning", proof: "Training at O'Clock, ViDev (React, Claude Code for companies) and Digibusiness (Google Ads)." },
-      ],
-    },
+    title: "Your project, step by step.",
+    intro: "What I do at each step, and what you get out of it. Keep scrolling.",
+    doLabel: "What I do",
+    gainLabel: "What you get",
+    alsoLabel: "And also",
+    steps: [
+      {
+        title: "Understand your need",
+        what: "We talk about your business and your goals, then I break the project into clear tasks.",
+        gain: "A site that answers your actual need, not a rough guess.",
+        skill: { title: "Client relations and teaching", proof: "I work with non-technical clients and turn their needs into technical solutions." },
+        tools: ["Tickets with business rules", "Notion"],
+      },
+      {
+        title: "Design a solid base",
+        what: "I choose how the site is built and how your information is organised.",
+        gain: "It can grow later without being rebuilt from scratch.",
+        skill: { title: "Rigour and organisation", proof: "I work ticket by ticket, with a structured workflow and written conventions." },
+        tools: ["Layered architecture", "REST APIs", "PostgreSQL", "Prisma", "Zod", "JWT", "Multi-repo setup"],
+      },
+      {
+        title: "Build your site",
+        what: "I develop the pages, forms, shop or booking system, for mobile and desktop.",
+        gain: "A fast tool your visitors enjoy using.",
+        skill: { title: "A controlled workflow", proof: "My workflow saves time without compromising code security, and I keep a firm grasp and understanding of that code." },
+        tools: ["React", "TypeScript", "Vite", "Tailwind CSS", "Shopify Hydrogen", "Design implementation", "Accessible animations", "Node.js", "Express", "Fastify", "Claude Code", "Rules, skills, agents, hooks", "MCP", "Ticket-to-PR workflow"],
+      },
+      {
+        title: "Check and go live",
+        what: "I test the key journeys, then I publish the site.",
+        gain: "Fewer bad surprises, and accounts in your name: you stay in control.",
+        skill: { title: "Transparency", proof: "Accounts and subscriptions are in the client's name, so they stay independent." },
+        tools: ["Manual smoke tests", "Automated smoke tests (Playwright)", "Test agents", "Git / GitHub", "Vercel", "Cloudflare Pages", "Render"],
+      },
+      {
+        title: "Measure the results",
+        what: "I set up tracking for visits and incoming requests.",
+        gain: "You know what your site brings you.",
+        skill: { title: "Results-driven", proof: "I think in conversions and return on investment, not only in code." },
+        tools: ["GA4 / GTM", "Conversion tracking", "Conversion-focused landing pages"],
+      },
+    ],
+    also: [
+      { title: "Proactive", proof: "For Colourpig, I proposed a React prototype, then a Shopify Hydrogen integration." },
+      { title: "Entrepreneurial mindset", proof: "I founded Madapes Agency in 2023 and manage my own clients." },
+      { title: "Continuous learning", proof: "Training at O'Clock, ViDev (React, Claude Code for companies) and Digibusiness (Google Ads)." },
+    ],
     languages: {
       label: "Languages",
       items: ["English: B1 to B2"],

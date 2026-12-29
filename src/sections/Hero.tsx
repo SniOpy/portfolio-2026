@@ -86,6 +86,9 @@ export function Hero() {
             <ButtonLink href={pick(site.cv)} download variant="ghost" icon={<Download />}>
               {t.hero.ctaCv}
             </ButtonLink>
+            <ButtonLink href="#contact" variant="ghost">
+              {t.nav.contact}
+            </ButtonLink>
             <ButtonLink
               href={site.github}
               target="_blank"

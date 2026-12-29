@@ -18,11 +18,47 @@ export interface Project {
   repo?: string;
   /** Optional screenshot placed in /public/projects. */
   image?: string;
+  /** Description of the screenshot. */
+  imageAlt?: Localized;
   /** CSS object-position for the image (default: "top"). */
   imagePosition?: "top" | "center";
 }
 
 export const projects: Project[] = [
+  {
+    id: "garden-of-foosa",
+    name: "The Garden of Foosa",
+    year: "2026",
+    category: "fullstack",
+    accent: "#34d399",
+    image: "/projects/garden-of-foosa.webp",
+    imageAlt: {
+      fr: "Page d'accueil de The Garden of Foosa : une terrasse en bois entourée de verdure, avec un fauteuil suspendu",
+      en: "The Garden of Foosa home page: a timber deck surrounded by greenery, with a hanging egg chair",
+    },
+    context: { fr: "Projet client · en cours", en: "Client project · in progress" },
+    summary: {
+      fr: "Site de réservation en ligne pour un gîte à Sydney, un projet client en cours : calendrier et devis automatique, paiement Stripe et PayPal, e-mails de confirmation et back-office du propriétaire.",
+      en: "Online booking site for a guest house in Sydney, a client project in progress: calendar and automatic quote, Stripe and PayPal payments, confirmation emails and an owner back office.",
+    },
+    engine: {
+      fr: [
+        "Architecture découplée : front React sur Cloudflare Pages, API Node.js sur Render, PostgreSQL sur Neon",
+        "Intégration de deux prestataires de paiement : Stripe et PayPal",
+        "Qualité outillée : tests Vitest et Playwright, pipeline CI/CD sur GitHub Actions",
+        "Tests menés par un agent IA et audit de sécurité",
+        "Prévu : synchronisation avec le calendrier Airbnb, pour aligner les disponibilités et éviter les doubles réservations",
+      ],
+      en: [
+        "Decoupled architecture: React front-end on Cloudflare Pages, Node.js API on Render, PostgreSQL on Neon",
+        "Two payment providers integrated: Stripe and PayPal",
+        "Quality built in: Vitest and Playwright tests, CI/CD pipeline on GitHub Actions",
+        "Testing run by an AI agent, plus a security audit",
+        "Planned: sync with the Airbnb calendar, to align availability and avoid double bookings",
+      ],
+    },
+    stack: ["React", "TypeScript", "Node.js", "Neon", "Stripe", "PayPal", "Zod", "API Groq", "Vitest", "Playwright"],
+  },
   {
     id: "tadara",
     name: "Tadara",
@@ -32,8 +68,8 @@ export const projects: Project[] = [
     image: "/projects/tadara.webp",
     context: { fr: "Landing page · lettre offerte", en: "Landing page · free letter" },
     summary: {
-      fr: "Landing page d'un abonnement de lettres pour enfants sur l'héritage de la civilisation arabo-musulmane. L'inscription envoie la lettre n°1 et, avec accord, les prochaines actualités.",
-      en: "Landing page for a kids' letter subscription about the heritage of Arab-Muslim civilisation. Signing up sends letter n°1 and, with consent, the upcoming news.",
+      fr: "Site d'inscription à un abonnement de lettres pour enfants sur l'héritage de la civilisation arabo-musulmane. Je l'ai développé seul : chaque inscrit reçoit la première lettre par e-mail.",
+      en: "Sign-up site for a kids' letter subscription about the heritage of Arab-Muslim civilisation. I built it on my own: each subscriber receives the first letter by email.",
     },
     engine: {
       fr: [
@@ -58,10 +94,15 @@ export const projects: Project[] = [
     year: "2026",
     category: "fullstack",
     accent: "#fb923c",
+    image: "/projects/kommit.webp",
+    imageAlt: {
+      fr: "Page d'accueil de Kommit : « Prêt(e) pour ton daily standup ? », avec les boutons de connexion et de création de compte",
+      en: "Kommit home page asking “Ready for your daily standup?” in French, with sign-in and sign-up buttons",
+    },
     context: { fr: "Configuration Claude Code · projet d'équipe", en: "Claude Code setup · team project" },
     summary: {
-      fr: "Application de résumé de standups par IA, développée en équipe sur deux dépôts indépendants. Ma partie mise en avant ici : ma configuration Claude Code, publique.",
-      en: "AI standup summary app, built as a team across two independent repositories. The part I highlight here: my public Claude Code setup.",
+      fr: "Application qui résume grâce à l'IA les points quotidiens d'une équipe, développée à plusieurs. Je mets en avant ici la façon dont j'encadre mon assistant IA.",
+      en: "App that uses AI to summarise a team's daily check-ins, built with others. What I highlight here is how I guide my AI assistant.",
     },
     engine: {
       fr: [

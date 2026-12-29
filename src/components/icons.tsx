@@ -53,3 +53,27 @@ export const Mail = (p: SVGProps<SVGSVGElement>) => (
     <path d="M3 6h18v12H3zM3 7l9 7 9-7" />
   </svg>
 );
+
+export const Chat = (p: SVGProps<SVGSVGElement>) => (
+  <svg {...base} {...p}>
+    <path d="M21 12a8 8 0 0 1-8 8H4l2-3a8 8 0 1 1 15-5ZM9 11h8M9 14h5" />
+  </svg>
+);
+
+export const Layers = (p: SVGProps<SVGSVGElement>) => (
+  <svg {...base} {...p}>
+    <path d="m12 3 9 5-9 5-9-5 9-5ZM3 13l9 5 9-5M3 17l9 5 9-5" />
+  </svg>
+);
+
+export const ShieldCheck = (p: SVGProps<SVGSVGElement>) => (
+  <svg {...base} {...p}>
+    <path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6l-8-3ZM8.5 12l2.5 2.5 4.5-5" />
+  </svg>
+);
+
+export const Chart = (p: SVGProps<SVGSVGElement>) => (
+  <svg {...base} {...p}>
+    <path d="M4 4v16h16M8 16v-4M12 16V8M16 16v-6" />
+  </svg>
+);
