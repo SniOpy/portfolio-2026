@@ -21,7 +21,6 @@ src/
 ├── i18n/          # FR / EN dictionaries + provider (EN is type-checked against FR)
 ├── hooks/         # Reusable animation & browser hooks
 ├── components/    # UI primitives (Button, Reveal, Nav, ProjectCard…)
-├── lab/           # Interactive demos
 └── sections/      # Page sections, composed in App.tsx
 ```
 
@@ -45,8 +44,7 @@ src/
 
 ## Accessibility
 
-- Native radio inputs for the shade picker, real `tablist` / `tabpanel` roles on project cards
-- Reorderable list works with pointer, touch **and** keyboard (↑ ↓)
+- real `tablist` / `tabpanel` roles on project cards
 - Skip link, visible focus styles, `prefers-reduced-motion` honoured globally
 
 ## Before deploying

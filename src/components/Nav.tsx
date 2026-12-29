@@ -36,10 +36,10 @@ export function Nav() {
 
   const links = [
     { href: "#projects", label: t.nav.projects, index: "01" },
-    { href: "#agentic", label: t.nav.agentic, index: "02" },
-    { href: "#lab", label: t.nav.lab, index: "03" },
-    { href: "#product", label: t.nav.product, index: "04" },
-    { href: "#skills", label: t.nav.skills, index: "05" },
+    { href: "#skills", label: t.nav.skills, index: "02" },
+    { href: "#ai", label: t.nav.ai, index: "03" },
+    { href: "#agentic", label: t.nav.agentic, index: "04" },
+    { href: "#product", label: t.nav.product, index: "05" },
     { href: "#contact", label: t.nav.contact, index: "06" },
   ];
 
@@ -60,7 +60,7 @@ export function Nav() {
           <span className="text-primary">{" />"}</span>
         </a>
 
-        <ul className="hidden items-center gap-5 text-sm whitespace-nowrap text-soft md:flex lg:gap-8">
+        <ul className="hidden items-center gap-5 text-sm whitespace-nowrap text-soft lg:flex xl:gap-8">
           {links.map((link) => (
             <li key={link.href}>
               <a href={link.href} className="group inline-flex items-baseline gap-1.5 transition-colors hover:text-ink">
@@ -72,7 +72,7 @@ export function Nav() {
         </ul>
 
         <div className="flex items-center gap-2">
-          <a href={site.sourceCode} target="_blank" rel="noopener noreferrer" className={cn(control, "hidden whitespace-nowrap sm:inline-flex md:hidden lg:inline-flex")}>
+          <a href={site.sourceCode} target="_blank" rel="noopener noreferrer" className={cn(control, "hidden whitespace-nowrap sm:inline-flex lg:hidden lg:inline-flex")}>
             <Code width={14} height={14} />
             {t.nav.source}
           </a>
@@ -90,7 +90,7 @@ export function Nav() {
             aria-expanded={open}
             aria-controls="mobile-menu"
             aria-label="Menu"
-            className={cn(control, "inline-flex w-10 justify-center md:hidden")}
+            className={cn(control, "inline-flex w-10 justify-center lg:hidden")}
           >
             <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.5" aria-hidden>
               {open ? <path d="M3 3l10 10M13 3L3 13" /> : <path d="M2 5h12M2 11h12" />}
@@ -100,7 +100,7 @@ export function Nav() {
       </nav>
 
       {open && (
-        <ul id="mobile-menu" className="container-page animate-fade-in border-t border-line pb-4 md:hidden">
+        <ul id="mobile-menu" className="container-page animate-fade-in border-t border-line pb-4 lg:hidden">
           {links.map((link) => (
             <li key={link.href} className="border-b border-line last:border-b-0">
               <a

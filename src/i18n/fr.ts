@@ -1,27 +1,27 @@
 export const fr = {
   meta: {
-    title: "Soufiane Ibnaïche — Développeur full stack React / TypeScript & IA agentique",
-    description: "Soufiane Ibnaïche — Développeur full stack React / TypeScript & IA agentique",
+    title: "Soufiane Ibnaïche — Développeur agentique full stack · React / Node.js / TypeScript",
+    description: "Soufiane Ibnaïche — Développeur agentique full stack · React / Node.js / TypeScript",
   },
   nav: {
     projects: "Projets",
-    agentic: "Agentique",
-    lab: "Lab",
-    product: "Mon plus",
+    agentic: "Technique",
+    ai: "IA",
+    product: "Le petit plus",
     skills: "Compétences",
     contact: "Contact",
     source: "Code du site",
     switchTo: "English",
   },
   hero: {
-    status: "Disponible · freelance ou CDI · remote / IDF / Tanger",
-    role: "Développeur full stack React / TypeScript & IA agentique",
+    status: "Disponible · freelance ou CDI · télétravail ou hybride",
+    role: "Développeur agentique full stack · React / Node.js / TypeScript",
     pitch:
-      "Je développe des applications web en React, TypeScript et Node.js avec un workflow agentique : Claude Code, configuré avec mes propres règles, skills et hooks, intervient du ticket à la pull request. L'IA accélère la livraison, je garde la main sur l'architecture et la qualité.",
+      "Développeur web freelance React / Node.js / TypeScript. Je livre des applications complètes avec l'aide de l'IA (Claude Code), dans un cadre que j'ai mis en place : des contrôles automatiques, des tests écrits avant le code, et une relecture de ma part avant chaque mise en ligne.",
     ctaProjects: "Voir mes projets",
     ctaCv: "Télécharger mon CV",
     photoAlt: "Portrait de Soufiane Ibnaïche",
-    meta: ["Composants typés", "Animations accessibles", "Mobile-first", "Claude Code & MCP"],
+    meta: ["Agence fondée en 2023", "Formations O'Clock et ViDev", "Tadara, un projet en ligne", "Des comptes au nom du client"],
   },
   stack: {
     eyebrow: "Stack",
@@ -41,11 +41,37 @@ export const fr = {
     open: "Voir le projet",
     close: "Fermer",
   },
+  ai: {
+    eyebrow: "IA",
+    title: "Comment j'utilise l'IA.",
+    intro: "L'IA est mon assistant, pas mon remplaçant. Je l'utilise pour avancer plus vite sur l'écriture du code et les tâches répétitives, avec des consignes que j'ai moi-même écrites.",
+    points: [
+      { title: "Je décide", text: "La façon de construire le projet reste mon choix." },
+      { title: "Je vérifie", text: "Je relis le travail avant de le mettre en ligne." },
+      { title: "Je réponds du résultat", text: "Si quelque chose ne va pas, c'est à moi de le corriger." },
+    ],
+  },
   agentic: {
-    eyebrow: "Agentique",
-    title: "Du ticket à la pull request, avec des agents.",
+    eyebrow: "Technique",
+    title: "Pour les profils techniques : un harnais autour de Claude Code.",
+    toolsLabel: "Stack et outils",
+    sourceLabel: "Voir le code de ce site",
+    harness: {
+      title: "Le harnais et ses garde-fous",
+      intro: "Je ne laisse pas l'agent travailler en roue libre : je conçois le cadre qui dit ce qu'il doit faire, ce qu'il n'a pas le droit de faire et comment son travail est contrôlé.",
+      items: [
+        { title: "Règles écrites", text: "Un CLAUDE.md et des skills donnent à l'agent les conventions du projet et la marche à suivre." },
+        { title: "Hooks", text: "Des contrôles automatiques bloquent une erreur avant qu'elle n'entre dans le code." },
+        { title: "Permissions", text: "Je définis ce que l'agent peut faire seul et ce qu'il ne peut pas faire." },
+        { title: "Subagents", text: "Des agents spécialisés prennent en charge des tâches précises, comme le test." },
+        { title: "Tests avant le code", text: "Les tests sont écrits d'abord, puis le code doit les faire passer." },
+        { title: "Agent QA et relecture", text: "Un agent testeur explore l'application, et je relis avant la mise en ligne." },
+      ],
+      proof: "Sur Kommit : 14 erreurs bloquées avant d'entrer dans le code, et plus de 100 tests écrits avant le code.",
+    },
     flow: {
       label: "Étapes du workflow",
+      title: "Du ticket à la pull request",
       steps: [
         { title: "Ticket Notion", detail: "" },
         { title: "start-ticket", detail: "branche" },
@@ -67,7 +93,6 @@ export const fr = {
     proof: {
       label: "Tadara en chiffres",
       stats: [
-        { value: "12", label: "jours" },
         { value: "21", label: "pull requests" },
         { value: "3", label: "dépôts" },
       ],
@@ -75,32 +100,9 @@ export const fr = {
     conclusion: "Ce ne sont pas des prompts magiques : ce sont des règles écrites, des tests et une relecture humaine à chaque PR.",
     training: "Formation Claude Code en entreprise (ViDev)",
   },
-  lab: {
-    eyebrow: "Lab",
-    title: "Trois démos pour juger mes animations React.",
-    intro:
-      "Aucune librairie d'animation : uniquement des hooks maison (FLIP, pointer events, scroll progress) qui respectent le réglage « réduire les animations ».",
-    shade: {
-      title: "Sélecteur de teintes",
-      hint: "Inspiré du projet Colourpig : indicateur partagé animé en FLIP.",
-      label: "Teinte",
-    },
-    reorder: {
-      title: "Liste réordonnable",
-      hint: "Glissez les cartes, ou utilisez ↑ ↓ au clavier.",
-      moveUp: "Monter",
-      moveDown: "Descendre",
-      items: ["Analyser le besoin", "Maquetter", "Développer", "Tester", "Mettre en ligne"],
-    },
-    scroll: {
-      title: "Animation pilotée par le scroll",
-      hint: "La progression du scroll pilote chaque carte (useScrollProgress).",
-      steps: ["Composant", "Hook", "Contexte", "Interface"],
-    },
-  },
   product: {
-    eyebrow: "Mon plus",
-    title: "Un développeur qui pense produit et conversion.",
+    eyebrow: "Le petit plus",
+    title: "Google Ads et acquisition client : je pense produit et conversion.",
     text: "Je gère des campagnes Google Ads pour plusieurs clients via mon agence, et j'ai approfondi le sujet en janvier 2026 avec une formation chez Digibusiness. Ça change ma façon de développer : je sais ce qui fait qu'une interface convertit, je mets en place le suivi des conversions (GA4, Google Tag Manager) et je mesure l'impact de ce que je livre.",
     caseText: "Un exemple parmi mes clients : une entreprise de prestation de services. Avec un budget de 2 000 € par mois, ses campagnes ont généré en six mois des demandes de devis allant jusqu'à 120 000 €.",
     agency: "Voir mon agence",
@@ -116,46 +118,53 @@ export const fr = {
   },
   skills: {
     eyebrow: "Compétences",
-    title: "Ce que je sais faire, et où je l'ai fait.",
-    intro: "Des compétences tirées de mes projets en production et de mes clients, pas d'une liste de mots-clés.",
-    hard: {
-      label: "Hard skills",
-      groups: [
-        {
-          title: "Front-end",
-          items: ["React", "TypeScript", "Vite", "Tailwind CSS", "Shopify Hydrogen", "Intégration de maquettes", "Animations accessibles"],
-        },
-        {
-          title: "Back-end",
-          items: ["Node.js", "Express", "Fastify", "API REST", "PostgreSQL", "Prisma", "Zod", "JWT", "Architecture en couches"],
-        },
-        {
-          title: "IA agentique",
-          items: ["Claude Code", "Rules, skills, agents, hooks", "MCP", "Workflow du ticket à la PR", "Agents de test", "Tickets avec règles métier"],
-        },
-        {
-          title: "Qualité et déploiement",
-          items: ["Smoke tests manuels", "Smoke tests automatisés (Playwright)", "Git / GitHub", "Multi-dépôts", "Vercel", "Cloudflare Pages", "Render", "Notion"],
-        },
-        {
-          title: "Marketing digital",
-          items: ["Google Ads", "GA4 / GTM", "Suivi des conversions", "Landing pages orientées conversion"],
-        },
-      ],
-    },
-    soft: {
-      label: "Soft skills",
-      items: [
-        { title: "Autonomie", proof: "J'ai développé seul tout le site Tadara, du front au back, en 12 jours." },
-        { title: "Esprit entrepreneurial", proof: "J'ai fondé Madapes Agency en 2024 et je gère mes propres clients." },
-        { title: "Relation client et pédagogie", proof: "J'accompagne des clients qui ne sont pas du métier et je traduis leur besoin en solution technique." },
-        { title: "Sens du résultat", proof: "Je pense conversions et retour sur investissement, pas seulement code." },
-        { title: "Force de proposition", proof: "Pour Colourpig, j'ai proposé un prototype React puis une intégration Shopify Hydrogen." },
-        { title: "Rigueur et organisation", proof: "Je travaille par tickets, avec un workflow structuré et des conventions écrites." },
-        { title: "Transparence", proof: "Les comptes et abonnements sont au nom du client, pour qu'il reste autonome." },
-        { title: "Apprentissage continu", proof: "Formations O'Clock, ViDev (React, Claude Code en entreprise) et Digibusiness (Google Ads)." },
-      ],
-    },
+    title: "Votre projet, étape par étape.",
+    intro: "Ce que je fais à chaque étape, et ce que vous y gagnez. Faites défiler.",
+    doLabel: "Ce que je fais",
+    gainLabel: "Ce que vous y gagnez",
+    alsoLabel: "Et aussi",
+    steps: [
+      {
+        title: "Comprendre votre besoin",
+        what: "On parle de votre activité et de vos objectifs, puis je découpe le projet en tâches claires.",
+        gain: "Un site qui répond à votre vrai besoin, pas à une idée approximative.",
+        skill: { title: "Relation client et pédagogie", proof: "J'accompagne des clients qui ne sont pas du métier et je traduis leur besoin en solution technique." },
+        tools: ["Tickets avec règles métier", "Notion"],
+      },
+      {
+        title: "Concevoir une base solide",
+        what: "Je choisis comment le site est construit et comment vos informations sont rangées.",
+        gain: "Vous pourrez le faire évoluer sans tout reconstruire.",
+        skill: { title: "Rigueur et organisation", proof: "Je travaille par tickets, avec un workflow structuré et des conventions écrites." },
+        tools: ["Architecture en couches", "API REST", "PostgreSQL", "Prisma", "Zod", "JWT", "Multi-dépôts"],
+      },
+      {
+        title: "Construire votre site",
+        what: "Je développe les pages, les formulaires, la boutique ou la réservation, sur mobile comme sur ordinateur.",
+        gain: "Un outil rapide et agréable à utiliser pour vos visiteurs.",
+        skill: { title: "Maîtrise du workflow", proof: "Mon workflow fait gagner du temps sans sacrifier la sécurité du code, et je garde la maîtrise et la compréhension de ce code." },
+        tools: ["React", "TypeScript", "Vite", "Tailwind CSS", "Shopify Hydrogen", "Intégration de maquettes", "Animations accessibles", "Node.js", "Express", "Fastify", "Claude Code", "Rules, skills, agents, hooks", "MCP", "Workflow du ticket à la PR"],
+      },
+      {
+        title: "Vérifier et mettre en ligne",
+        what: "Je teste les parcours importants, puis je publie le site.",
+        gain: "Moins de mauvaises surprises, et des comptes à votre nom : vous gardez la main.",
+        skill: { title: "Transparence", proof: "Les comptes et abonnements sont au nom du client, pour qu'il reste autonome." },
+        tools: ["Smoke tests manuels", "Smoke tests automatisés (Playwright)", "Agents de test", "Git / GitHub", "Vercel", "Cloudflare Pages", "Render"],
+      },
+      {
+        title: "Mesurer les résultats",
+        what: "Je mets en place le suivi des visites et des demandes reçues.",
+        gain: "Vous savez ce que votre site vous rapporte.",
+        skill: { title: "Sens du résultat", proof: "Je pense conversions et retour sur investissement, pas seulement code." },
+        tools: ["GA4 / GTM", "Suivi des conversions", "Landing pages orientées conversion"],
+      },
+    ],
+    also: [
+      { title: "Force de proposition", proof: "Pour Colourpig, j'ai proposé un prototype React puis une intégration Shopify Hydrogen." },
+      { title: "Esprit entrepreneurial", proof: "J'ai fondé Madapes Agency en 2023 et je gère mes propres clients." },
+      { title: "Apprentissage continu", proof: "Formations O'Clock, ViDev (React, Claude Code en entreprise) et Digibusiness (Google Ads)." },
+    ],
     languages: {
       label: "Langues",
       items: ["Anglais : B1 vers B2"],
@@ -164,7 +173,7 @@ export const fr = {
   contact: {
     eyebrow: "Contact",
     title: "Un projet React / Node ou IA agentique ? Parlons-en.",
-    text: "Disponible en freelance ou en CDI : télétravail, hybride en Île-de-France ou Tanger.",
+    text: "Disponible en freelance ou en CDI : télétravail ou hybride.",
     linkedin: "Écrire sur LinkedIn",
     email: "M'envoyer un e-mail",
   },

@@ -127,7 +127,7 @@ export function ProjectDialog({ project, origin, onClose }: ProjectDialogProps) 
           {project.image ? (
             <img
               src={project.image}
-              alt=""
+              alt={project.imageAlt ? pick(project.imageAlt) : ""}
               className={cn("h-full w-full object-cover", project.imagePosition === "center" ? "object-center" : "object-top")}
             />
           ) : (

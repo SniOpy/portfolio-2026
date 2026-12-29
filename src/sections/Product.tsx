@@ -12,7 +12,7 @@ export function Product() {
   return (
     <section id="product" aria-labelledby="product-title" className="scroll-mt-20 py-24 md:py-32">
       <div className="container-page">
-        <SectionHeader id="product-title" index="04" eyebrow={t.product.eyebrow} title={t.product.title} />
+        <SectionHeader id="product-title" index="05" eyebrow={t.product.eyebrow} title={t.product.title} />
 
         <div className="grid items-start gap-10 md:grid-cols-[180px_1fr] md:gap-10">
           <div aria-hidden className="hidden md:block" />
