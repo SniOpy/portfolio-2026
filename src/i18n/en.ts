@@ -16,7 +16,7 @@ export const en: Dict = {
     switchTo: "Français",
   },
   hero: {
-    status: "Available · freelance or permanent · remote / Paris region / Tangier",
+    status: "Available · freelance or permanent · remote or hybrid",
     role: "Full-stack agentic developer · React / Node.js / TypeScript",
     pitch:
       "Freelance React / Node.js / TypeScript web developer. I deliver complete applications with the help of AI (Claude Code), within a framework I set up: automated checks, tests written before the code, and my own review before every release.",
@@ -174,7 +174,7 @@ export const en: Dict = {
   contact: {
     eyebrow: "Contact",
     title: "A React / Node or agentic AI project? Let's talk.",
-    text: "Available for freelance or permanent work: remote, hybrid in the Paris region, or Tangier.",
+    text: "Available for freelance or permanent work: remote or hybrid.",
     linkedin: "Message me on LinkedIn",
     email: "Send me an email",
   },

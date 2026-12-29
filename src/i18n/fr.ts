@@ -14,7 +14,7 @@ export const fr = {
     switchTo: "English",
   },
   hero: {
-    status: "Disponible · freelance ou CDI · remote / IDF / Tanger",
+    status: "Disponible · freelance ou CDI · télétravail ou hybride",
     role: "Développeur agentique full stack · React / Node.js / TypeScript",
     pitch:
       "Développeur web freelance React / Node.js / TypeScript. Je livre des applications complètes avec l'aide de l'IA (Claude Code), dans un cadre que j'ai mis en place : des contrôles automatiques, des tests écrits avant le code, et une relecture de ma part avant chaque mise en ligne.",
@@ -173,7 +173,7 @@ export const fr = {
   contact: {
     eyebrow: "Contact",
     title: "Un projet React / Node ou IA agentique ? Parlons-en.",
-    text: "Disponible en freelance ou en CDI : télétravail, hybride en Île-de-France ou Tanger.",
+    text: "Disponible en freelance ou en CDI : télétravail ou hybride.",
     linkedin: "Écrire sur LinkedIn",
     email: "M'envoyer un e-mail",
   },
