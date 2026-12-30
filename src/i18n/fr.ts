@@ -1,7 +1,7 @@
 export const fr = {
   meta: {
-    title: "Soufiane Ibnaïche — Développeur agentique full stack · React / Node.js / TypeScript",
-    description: "Soufiane Ibnaïche — Développeur agentique full stack · React / Node.js / TypeScript",
+    title: "Soufiane Ibnaïche — Développeur agentique · React · NodeJs · TypeScript",
+    description: "Soufiane Ibnaïche — Développeur agentique · React · NodeJs · TypeScript",
   },
   nav: {
     projects: "Projets",
@@ -14,10 +14,9 @@ export const fr = {
     switchTo: "English",
   },
   hero: {
-    status: "Disponible · freelance ou CDI · télétravail ou hybride",
-    role: "Développeur agentique full stack · React / Node.js / TypeScript",
-    pitch:
-      "Développeur web freelance React / Node.js / TypeScript. Je livre des applications complètes avec l'aide de l'IA (Claude Code), dans un cadre que j'ai mis en place : des contrôles automatiques, des tests écrits avant le code, et une relecture de ma part avant chaque mise en ligne.",
+    status: "Disponible immédiatement · freelance ou CDI · télétravail ou hybride",
+    role: "Développeur agentique · React · NodeJs · TypeScript",
+    pitch: "Développeur web freelance React / Node.js / TypeScript. Je conçois le harnais qui encadre Claude Code : un workflow IA avec garde-fous (hooks, permissions, subagents) et des tests écrits avant le code, pour livrer des applications que je relis avant leur mise en ligne.",
     ctaProjects: "Voir mes projets",
     ctaCv: "Télécharger mon CV",
     photoAlt: "Portrait de Soufiane Ibnaïche",
@@ -93,8 +92,8 @@ export const fr = {
     proof: {
       label: "Tadara en chiffres",
       stats: [
-        { value: "21", label: "pull requests" },
-        { value: "3", label: "dépôts" },
+        { value: "150", label: "inscrits en 2 mois" },
+        { value: "38", label: "fichiers de tests" },
       ],
     },
     conclusion: "Ce ne sont pas des prompts magiques : ce sont des règles écrites, des tests et une relecture humaine à chaque PR.",
@@ -103,18 +102,8 @@ export const fr = {
   product: {
     eyebrow: "Le petit plus",
     title: "Google Ads et acquisition client : je pense produit et conversion.",
-    text: "Je gère des campagnes Google Ads pour plusieurs clients via mon agence, et j'ai approfondi le sujet en janvier 2026 avec une formation chez Digibusiness. Ça change ma façon de développer : je sais ce qui fait qu'une interface convertit, je mets en place le suivi des conversions (GA4, Google Tag Manager) et je mesure l'impact de ce que je livre.",
-    caseText: "Un exemple parmi mes clients : une entreprise de prestation de services. Avec un budget de 2 000 € par mois, ses campagnes ont généré en six mois des demandes de devis allant jusqu'à 120 000 €.",
+    text: "Je gère des campagnes Google Ads pour plusieurs clients via mon agence, et j'ai approfondi le sujet avec une formation chez Digibusiness. Ça change ma façon de développer : je sais ce qui fait qu'une interface convertit, je mets en place le suivi des conversions (GA4, Google Tag Manager) et je mesure l'impact de ce que je livre.",
     agency: "Voir mon agence",
-    result: {
-      label: "Étude de cas · prestation de services",
-      upTo: "Jusqu'à",
-      of: "de demandes de devis pour ce client",
-      stats: [
-        { label: "Budget publicitaire", value: "2 000 € / mois" },
-        { label: "Durée", value: "6 mois" },
-      ],
-    },
   },
   skills: {
     eyebrow: "Compétences",
@@ -129,28 +118,28 @@ export const fr = {
         what: "On parle de votre activité et de vos objectifs, puis je découpe le projet en tâches claires.",
         gain: "Un site qui répond à votre vrai besoin, pas à une idée approximative.",
         skill: { title: "Relation client et pédagogie", proof: "J'accompagne des clients qui ne sont pas du métier et je traduis leur besoin en solution technique." },
-        tools: ["Tickets avec règles métier", "Notion"],
+        tools: ["Agile (Trello, Notion)", "Tickets Notion"],
       },
       {
         title: "Concevoir une base solide",
         what: "Je choisis comment le site est construit et comment vos informations sont rangées.",
         gain: "Vous pourrez le faire évoluer sans tout reconstruire.",
         skill: { title: "Rigueur et organisation", proof: "Je travaille par tickets, avec un workflow structuré et des conventions écrites." },
-        tools: ["Architecture en couches", "API REST", "PostgreSQL", "Prisma", "Zod", "JWT", "Multi-dépôts"],
+        tools: ["API REST", "PostgreSQL", "Prisma", "sorties structurées (Zod)", "authentification (JWT, better-auth)"],
       },
       {
         title: "Construire votre site",
         what: "Je développe les pages, les formulaires, la boutique ou la réservation, sur mobile comme sur ordinateur.",
         gain: "Un outil rapide et agréable à utiliser pour vos visiteurs.",
         skill: { title: "Maîtrise du workflow", proof: "Mon workflow fait gagner du temps sans sacrifier la sécurité du code, et je garde la maîtrise et la compréhension de ce code." },
-        tools: ["React", "TypeScript", "Vite", "Tailwind CSS", "Shopify Hydrogen", "Intégration de maquettes", "Animations accessibles", "Node.js", "Express", "Fastify", "Claude Code", "Rules, skills, agents, hooks", "MCP", "Workflow du ticket à la PR"],
+        tools: ["React 19", "TypeScript", "Tailwind", "TanStack Query", "Node.js", "Express.js", "API LLM (Groq)", "streaming SSE", "tâches cron", "Stripe", "PayPal", "Brevo", "Vercel Blob", "Neon", "Agents IA", "Claude Code", "CLAUDE.md", "context et prompt engineering", "subagents", "skills", "hooks", "MCP (Playwright, Figma)", "garde-fous et permissions"],
       },
       {
         title: "Vérifier et mettre en ligne",
         what: "Je teste les parcours importants, puis je publie le site.",
         gain: "Moins de mauvaises surprises, et des comptes à votre nom : vous gardez la main.",
         skill: { title: "Transparence", proof: "Les comptes et abonnements sont au nom du client, pour qu'il reste autonome." },
-        tools: ["Smoke tests manuels", "Smoke tests automatisés (Playwright)", "Agents de test", "Git / GitHub", "Vercel", "Cloudflare Pages", "Render"],
+        tools: ["TDD (tests avant le code)", "Vitest", "Playwright", "agent QA testeur (tests scriptés et exploratoires)", "Git", "GitHub Actions (lint, tests, build)", "pull requests", "code review", "Vercel", "Render"],
       },
       {
         title: "Mesurer les résultats",
@@ -167,13 +156,13 @@ export const fr = {
     ],
     languages: {
       label: "Langues",
-      items: ["Anglais : B1 vers B2"],
+      items: ["Anglais : professionnel complet"],
     },
   },
   contact: {
     eyebrow: "Contact",
     title: "Un projet React / Node ou IA agentique ? Parlons-en.",
-    text: "Disponible en freelance ou en CDI : télétravail ou hybride.",
+    text: "Disponible immédiatement, en freelance ou en CDI : télétravail ou hybride.",
     linkedin: "Écrire sur LinkedIn",
     email: "M'envoyer un e-mail",
   },

@@ -39,7 +39,6 @@ src/
 | `Stack` marquee | Speed and direction follow scroll velocity (low-pass filtered), skews with the "wind" | One rAF loop, no keyframes |
 | `SplitReveal` | Words rise out of clipping masks with a stagger | Screen readers get the plain sentence |
 | `useScramble` | Text decodes from random glyphs on language switch, replays on hover | Final text reserves the layout: no shift |
-| `useCountUp` | Ease-out-expo counter, `Intl.NumberFormat` per locale | Triggered once in view |
 | `usePrefersReducedMotion` | `useSyncExternalStore` over `matchMedia` | Every animation respects the OS “reduce motion” setting |
 
 ## Accessibility
