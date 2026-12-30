@@ -2,8 +2,8 @@ import type { Dict } from "./fr";
 
 export const en: Dict = {
   meta: {
-    title: "Soufiane Ibnaïche — Full-stack agentic developer · React / Node.js / TypeScript",
-    description: "Soufiane Ibnaïche — Full-stack agentic developer · React / Node.js / TypeScript",
+    title: "Soufiane Ibnaïche — Agentic developer · React · Node.js · TypeScript",
+    description: "Soufiane Ibnaïche — Agentic developer · React · Node.js · TypeScript",
   },
   nav: {
     projects: "Projects",
@@ -16,10 +16,9 @@ export const en: Dict = {
     switchTo: "Français",
   },
   hero: {
-    status: "Available · freelance or permanent · remote or hybrid",
-    role: "Full-stack agentic developer · React / Node.js / TypeScript",
-    pitch:
-      "Freelance React / Node.js / TypeScript web developer. I deliver complete applications with the help of AI (Claude Code), within a framework I set up: automated checks, tests written before the code, and my own review before every release.",
+    status: "Available immediately · freelance or permanent role · remote or hybrid",
+    role: "Agentic developer · React · Node.js · TypeScript",
+    pitch: "Freelance web developer, React / Node.js / TypeScript. I design the harness around Claude Code: an AI workflow with guardrails (hooks, permissions, subagents) and tests written before the code, to ship applications that I review before they go live.",
     ctaProjects: "See my projects",
     ctaCv: "Download my resume",
     photoAlt: "Portrait of Soufiane Ibnaïche",
@@ -94,8 +93,8 @@ export const en: Dict = {
     proof: {
       label: "Tadara in numbers",
       stats: [
-        { value: "21", label: "pull requests" },
-        { value: "3", label: "repositories" },
+        { value: "150", label: "sign-ups in 2 months" },
+        { value: "38", label: "test files" },
       ],
     },
     conclusion: "No magic prompts: written rules, tests and a human review on every PR.",
@@ -104,18 +103,8 @@ export const en: Dict = {
   product: {
     eyebrow: "Extra edge",
     title: "Google Ads and client acquisition: I think product and conversion.",
-    text: "I run Google Ads campaigns for several clients through my agency, and I went deeper in January 2026 with a training at Digibusiness. It shapes the way I build: I know what makes an interface convert, I set up conversion tracking (GA4, Google Tag Manager) and I measure the impact of what I ship.",
-    caseText: "One example among my clients: a service business. With a €2,000 monthly budget, its campaigns generated quote requests of up to €120,000 in six months.",
+    text: "I run Google Ads campaigns for several clients through my agency, and I went deeper with a training at Digibusiness. It shapes the way I build: I know what makes an interface convert, I set up conversion tracking (GA4, Google Tag Manager) and I measure the impact of what I ship.",
     agency: "See my agency",
-    result: {
-      label: "Case study · service business",
-      upTo: "Up to",
-      of: "in quote requests for this client",
-      stats: [
-        { label: "Ad budget", value: "€2,000 / month" },
-        { label: "Duration", value: "6 months" },
-      ],
-    },
   },
   skills: {
     eyebrow: "Skills",
@@ -130,28 +119,28 @@ export const en: Dict = {
         what: "We talk about your business and your goals, then I break the project into clear tasks.",
         gain: "A site that answers your actual need, not a rough guess.",
         skill: { title: "Client relations and teaching", proof: "I work with non-technical clients and turn their needs into technical solutions." },
-        tools: ["Tickets with business rules", "Notion"],
+        tools: ["Agile (Trello, Notion)", "Notion tickets"],
       },
       {
         title: "Design a solid base",
         what: "I choose how the site is built and how your information is organised.",
         gain: "It can grow later without being rebuilt from scratch.",
         skill: { title: "Rigour and organisation", proof: "I work ticket by ticket, with a structured workflow and written conventions." },
-        tools: ["Layered architecture", "REST APIs", "PostgreSQL", "Prisma", "Zod", "JWT", "Multi-repo setup"],
+        tools: ["REST API", "PostgreSQL", "Prisma", "structured outputs (Zod)", "authentication (JWT, better-auth)"],
       },
       {
         title: "Build your site",
         what: "I develop the pages, forms, shop or booking system, for mobile and desktop.",
         gain: "A fast tool your visitors enjoy using.",
         skill: { title: "A controlled workflow", proof: "My workflow saves time without compromising code security, and I keep a firm grasp and understanding of that code." },
-        tools: ["React", "TypeScript", "Vite", "Tailwind CSS", "Shopify Hydrogen", "Design implementation", "Accessible animations", "Node.js", "Express", "Fastify", "Claude Code", "Rules, skills, agents, hooks", "MCP", "Ticket-to-PR workflow"],
+        tools: ["React 19", "TypeScript", "Tailwind", "TanStack Query", "Node.js", "Express.js", "LLM API (Groq)", "SSE streaming", "cron jobs", "Stripe", "PayPal", "Brevo", "Vercel Blob", "Neon", "AI agents", "Claude Code", "CLAUDE.md", "context and prompt engineering", "subagents", "skills", "hooks", "MCP (Playwright, Figma)", "guardrails and permissions"],
       },
       {
         title: "Check and go live",
         what: "I test the key journeys, then I publish the site.",
         gain: "Fewer bad surprises, and accounts in your name: you stay in control.",
         skill: { title: "Transparency", proof: "Accounts and subscriptions are in the client's name, so they stay independent." },
-        tools: ["Manual smoke tests", "Automated smoke tests (Playwright)", "Test agents", "Git / GitHub", "Vercel", "Cloudflare Pages", "Render"],
+        tools: ["TDD (tests before code)", "Vitest", "Playwright", "QA tester agent (scripted and exploratory tests)", "Git", "GitHub Actions (lint, tests, build)", "pull requests", "code review", "Vercel", "Render"],
       },
       {
         title: "Measure the results",
@@ -168,13 +157,13 @@ export const en: Dict = {
     ],
     languages: {
       label: "Languages",
-      items: ["English: B1 to B2"],
+      items: ["English: full professional proficiency"],
     },
   },
   contact: {
     eyebrow: "Contact",
     title: "A React / Node or agentic AI project? Let's talk.",
-    text: "Available for freelance or permanent work: remote or hybrid.",
+    text: "Available immediately, freelance or permanent role: remote or hybrid.",
     linkedin: "Message me on LinkedIn",
     email: "Send me an email",
   },
